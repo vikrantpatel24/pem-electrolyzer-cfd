@@ -1,0 +1,54 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _9a9aeb73-20260127 OPENFOAM=2312 patch=260127 version=2312
+Arch   : "LSB;label=32;scalar=64"
+Exec   : simpleFoam -postProcess -func wallShearStress -latestTime
+Date   : Dec 27 2026
+Time   : 19:51:36
+Host   : VikrantPatel
+PID    : 11400
+I/O    : uncollated
+Case   : /home/vikrant24/OpenFOAM/pem-electrolyzer-cfd/cases/serpentine_6p2mm_hex_L4
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 565
+
+
+SIMPLE: convergence criteria
+    field p	 tolerance 1e-07
+    field U	 tolerance 1e-07
+
+wallShearStress wallShearStress:
+    processing all (2) wall patches
+
+Time = 565
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+No MRF models present
+
+No finite volume options present
+wallShearStress wallShearStress write:
+    writing field wallShearStress
+    min/max(walls) = (-0.001293619181 -0.001109478754 -0.0007650236732), (0.0007766053629 0.00110947864 0.0007650236732)
+    min/max(ptl_interface) = (-0.001025408967 -0.0009394677358 -0.0005138069089), (0.0007766053631 0.0009394670891 0.0002141901433)
+
+End
+

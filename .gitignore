@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .vscode/
 .DS_Store
+
+# Generated mesh and SALOME study files
+*.unv
+*.hdf

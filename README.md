@@ -1,8 +1,209 @@
-# PEM Electrolyzer CFD
+﻿# PEM Water Electrolyzer – CFD and Flow-Field Optimization
 
-Computational modelling and flow-field optimization of a PEM water electrolyzer using Python, SALOME and OpenFOAM.
+**Vikrant Patel | M.Sc. Sustainable Energy and Process Engineering | TU Berlin**
 
-## Experimental reference
+This project investigates the influence of serpentine flow-field geometry on the hydraulic and electrochemical performance of a proton exchange membrane water electrolyzer (PEMWE).
 
-Ernst et al. (2026).
+Python is used for thermodynamic, electrochemical and energy calculations. The flow channels are discretized using structured hexahedral meshes generated in SALOME and simulated in OpenFOAM. Experimental electrochemical measurements from Ernst et al. (2026) are used alongside the CFD results to assess different flow-field configurations.
+
+## 1. Operating conditions
+
+| Parameter | Value |
+|---|---:|
+| Temperature | 80 °C |
+| Operating pressure | 1 bar absolute |
+| Active cell area | 5 cm² |
+| Water flow rate | 5 mL/min |
+| Channel width | 1 mm |
+| Channel depth | 1 mm |
+| Water density | 971.8 kg/m³ |
+| Kinematic viscosity | 3.64 × 10⁻⁷ m²/s |
+| Mean inlet velocity | 0.08333 m/s |
+| Reynolds number | 229 |
+
+The CFD model assumes steady, incompressible, isothermal and laminar single-phase water flow. The PTL interface is represented by an impermeable no-slip boundary.
+
+## 2. Electrochemical model
+
+The Python model calculates reversible and thermoneutral cell voltages, hydrogen production, electrochemical voltage losses, electrical power consumption and hydrogen-specific energy consumption.
+
+The polarization model was calibrated against digitized experimental measurements for the F1 PTL with a 0.7 mm land width. Data at higher current densities were withheld from calibration.
+
+| Model assessment | Result |
+|---|---:|
+| Calibration RMSE | 1.70 mV |
+| Held-out RMSE | 6.24 mV |
+| Experimental voltage at 6 A/cm² | 1.924 V |
+| Model voltage at 6 A/cm² | 1.932 V |
+
+![Polarization curve](figures/polarization_curve.png)
+
+![Energy analysis](figures/energy_analysis.png)
+
+The held-out data belong to the same experimental study and are not an independent experimental validation dataset.
+
+## 3. Flow-field geometry
+
+Four serpentine designs were constructed using channel dimensions and lengths reported in the experimental reference.
+
+| Land width (mm) | Straight passes | U-turns | Channel length (mm) | Hexahedral cells |
+|---:|---:|---:|---:|---:|
+| 0.7 | 14 | 13 | 323 | 559,440 |
+| 1.4 | 10 | 9 | 237 | 410,544 |
+| 3.3 | 6 | 5 | 151 | 261,216 |
+| 6.2 | 4 | 3 | 108 | 187,344 |
+
+The inlet and outlet are simplified as terminal channel faces. Manifolds and porous transport within the PTL are not resolved.
+
+## 4. Numerical methodology
+
+The steady Navier–Stokes equations are solved using simpleFoam in OpenFOAM v2312. Pressure–velocity coupling is performed using the SIMPLE algorithm.
+
+The velocity convection term is discretized using a bounded linear-upwind scheme. The pressure and velocity residual convergence criteria are both set to 10⁻⁷.
+
+A prescribed velocity is applied at the inlet, zero gauge pressure at the outlet and no-slip conditions at the channel walls and PTL interface.
+
+### Mesh refinement
+
+Four structured mesh resolutions were investigated for the 0.7 mm reference geometry.
+
+| Level | Hexahedral cells | Pressure drop (Pa) |
+|---|---:|---:|
+| L1 | 20,720 | 305.19 |
+| L2 | 70,164 | 341.78 |
+| L3 | 165,760 | 360.79 |
+| L4 | 559,440 | 371.64 |
+
+The pressure drop changes by 2.92% between L3 and L4, relative to L4. The L4 resolution was adopted for the remaining flow-field geometries. Complete grid independence has not been established.
+
+All final structured meshes passed the extended OpenFOAM mesh-quality checks, with zero non-orthogonality and negligible numerical skewness.
+
+### Analytical verification
+
+An independent straight square-duct case was simulated and compared with the analytical fully developed laminar-flow solution.
+
+| Case | Pressure drop (Pa) | Relative error |
+|---|---:|---:|
+| Analytical solution | 41.940 | — |
+| Coarse CFD mesh | 40.862 | 2.57% |
+| Fine CFD mesh | 41.664 | 0.66% |
+
+The velocity profile in the serpentine channel was also compared with the analytical square-duct profile, giving a normalized RMSE of approximately 3.69%.
+
+![Velocity profile verification](figures/velocity_profile_comparison_L4.png)
+
+These comparisons verify the numerical treatment of laminar duct flow. They do not constitute experimental validation of the serpentine pressure drop.
+
+## 5. CFD results
+
+### Velocity distribution
+
+![Velocity comparison](figures/velocity_contour_comparison.png)
+
+The velocity distributions exhibit developed channel-flow profiles along straight sections and local redistribution near the bends.
+
+### Pressure distribution
+
+![Pressure comparison](figures/pressure_contour_comparison.png)
+
+The overall pressure drop decreases as the land width increases and the channel length decreases.
+
+### PTL wall shear stress
+
+![PTL shear stress comparison](figures/ptl_shear_contour_comparison.png)
+
+Higher local shear stresses occur near several channel bends. The 3.3 mm geometry produces the highest area-weighted mean shear stress among the investigated designs.
+
+### Hydraulic comparison
+
+| Land width (mm) | Pressure drop (Pa) | Hydraulic power (µW) | Mean PTL shear (Pa) |
+|---:|---:|---:|---:|
+| 0.7 | 371.64 | 30.97 | 0.26242 |
+| 1.4 | 283.81 | 23.65 | 0.27041 |
+| 3.3 | 195.46 | 16.29 | 0.28309 |
+| 6.2 | 138.64 | 11.55 | 0.27805 |
+
+![Hydraulic comparison](figures/flowfield_comparison.png)
+
+The 6.2 mm design reduces the total pressure drop by 62.70% relative to the reference geometry. However, the pressure drop per unit channel length does not show the same reduction, indicating that the shorter total flow path is an important factor.
+
+## 6. Hydraulic and electrochemical design comparison
+
+Experimental cell voltages for three different PTL materials are combined with the calculated single-phase pressure drops.
+
+The two Pareto objectives are the minimization of pressure drop and experimental cell voltage. The analysis is performed separately for each PTL material using the reported mean voltage values.
+
+![Design optimization](figures/design_optimization.png)
+
+The open circles in the left panel identify nominal Pareto-optimal configurations. Error bars represent the reported experimental standard deviations.
+
+| PTL | Selected candidate | Pressure drop (Pa) | Electrical SEC (kWh/kg H₂) |
+|---|---:|---:|---:|
+| F1 | 6.2 mm | 138.64 | 51.08 |
+| F2 | 3.3 mm | 195.46 | 51.08 |
+| S | 1.4 mm | 283.81 | 50.52 |
+
+For F1, the 6.2 mm land width provides the lowest hydraulic resistance with little observed difference in experimental cell voltage compared with the 0.7 mm design.
+
+For F2 and S, the selected configurations represent compromises between hydraulic and electrical performance. They are not unique mathematical optima.
+
+The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption.
+
+## 7. Repository structure
+
+    geometry/        SALOME geometry and structured mesh generation
+    openfoam/        Solver setup and analytical verification cases
+    python/          Physical models, data processing and optimization
+    postprocessing/  ParaView scripts
+    validation/      Experimental reference data
+    results/         Numerical results, convergence and verification logs
+    figures/         CFD contours and quantitative comparisons
+
+## 8. Reproducing the calculations
+
+### Software
+
+- Python
+- SALOME 9.16.0
+- OpenFOAM v2312
+- ParaView 6.1.1
+- Ubuntu under Windows Subsystem for Linux
+
+Install the Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+The thermodynamic and electrochemical calculations can be reproduced using the scripts in the `python` directory.
+
+The structured meshes are generated using `geometry/mesh_serpentine_hex.py` and `geometry/mesh_flowfield_hex.py`. Select the required design and refinement level before running the scripts in SALOME.
+
+The exported UNV meshes are imported using `ideasUnvToFoam` and converted from millimetres to metres. The OpenFOAM cases must be stored in a directory without spaces.
+
+The scripts `openfoam/setup_single_phase.sh` and `openfoam/run_flowfield.sh` contain the boundary conditions, discretization settings and simulation workflow. The baseline mesh must be imported and prepared before running the additional flow-field cases.
+
+The straight-duct verification cases contain the blockMesh dictionaries and solver settings.
+
+Local Windows and WSL paths in the mesh-generation and post-processing scripts must be adjusted for other installations.
+
+Large generated meshes and SALOME study files are excluded from Git. The repository retains the generation scripts, solver dictionaries, convergence logs and processed numerical results.
+
+## 9. Model limitations
+
+- Oxygen generation, bubble transport and two-phase flow are not resolved.
+- The porous structure, permeability and saturation of the PTL are not included in the CFD domain.
+- Experimental electrochemical performance is evaluated separately from the CFD model.
+- Hydrogen production calculations assume 100% Faradaic efficiency.
+- Hydraulic pumping power excludes pump inefficiency and other auxiliary loads.
+- Mesh refinement was investigated for the reference geometry rather than independently for all four designs.
+
+## Reference
+
+Matthias F. Ernst, Charlotte Schriever, Carina Schramm, Matthias Kornherr, Jannik Birkholz and Hubert A. Gasteiger (2026).
+
+*Correlating Flow Field Geometry and Porous Transport Layer Properties for Efficient PEM Water Electrolysis.*
+
+Journal of The Electrochemical Society, 173, 114501.
+
 https://doi.org/10.1149/1945-7111/ae7193

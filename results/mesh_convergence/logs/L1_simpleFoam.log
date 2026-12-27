@@ -1,0 +1,3439 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _9a9aeb73-20260127 OPENFOAM=2312 patch=260127 version=2312
+Arch   : "LSB;label=32;scalar=64"
+Exec   : simpleFoam
+Date   : Dec 27 2026
+Time   : 16:58:17
+Host   : VikrantPatel
+PID    : 1203
+I/O    : uncollated
+Case   : /home/vikrant24/OpenFOAM/pem-electrolyzer-cfd/cases/serpentine_07mm_hex_L1_fixed
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: convergence criteria
+    field p	 tolerance 1e-07
+    field U	 tolerance 1e-07
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+No MRF models present
+
+No finite volume options present
+
+Starting time loop
+
+surfaceFieldValue inletPressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inletFlow:
+    operation     = sum
+
+
+surfaceFieldValue outletPressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outletFlow:
+    operation     = sum
+
+
+Time = 1
+
+smoothSolver:  Solving for Ux, Initial residual = 4.846759053e-07, Final residual = 4.397031407e-10, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1, Final residual = 0.001672824152, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.777142689e-06, Final residual = 1.985836067e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.006576995878, No Iterations 11
+time step continuity errors : sum local = 0.00169685136, global = -6.390916027e-05, cumulative = -6.390916027e-05
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    total faces   = 16
+    total area    = 1e-06
+
+    areaAverage(inlet) of p = 0.4506521143
+
+surfaceFieldValue inletFlow write:
+    total faces   = 16
+    total area    = 1e-06
+
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    total faces   = 16
+    total area    = 1e-06
+
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    total faces   = 16
+    total area    = 1e-06
+
+    sum(outlet) of phi = 8.331269064e-08
+
+Time = 2
+
+smoothSolver:  Solving for Ux, Initial residual = 0.1726111731, Final residual = 0.0158368716, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.1328497796, Final residual = 0.008394924972, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.586177669, Final residual = 0.02147808682, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.125069481, Final residual = 0.0009851867601, No Iterations 7
+time step continuity errors : sum local = 0.02418938967, global = -0.0005205182887, cumulative = -0.000584427449
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 3.109758184
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.316520589e-08
+
+Time = 3
+
+smoothSolver:  Solving for Ux, Initial residual = 0.2428731661, Final residual = 0.02216698221, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.360776524, Final residual = 0.02186661525, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.5482498235, Final residual = 0.02871110177, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.04903650238, Final residual = 0.0002971038834, No Iterations 5
+time step continuity errors : sum local = 0.04655612859, global = 0.001091978679, cumulative = 0.0005075512296
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 2.474986833
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.368604241e-08
+
+Time = 4
+
+smoothSolver:  Solving for Ux, Initial residual = 0.1316379197, Final residual = 0.01198259978, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.1643279792, Final residual = 0.009989961211, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.315830062, Final residual = 0.01804698687, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.07176917401, Final residual = 0.0005779735066, No Iterations 5
+time step continuity errors : sum local = 0.07651809322, global = 0.001103124782, cumulative = 0.001610676012
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2852324962
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.36896426e-08
+
+Time = 5
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0652132592, Final residual = 0.005336117383, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.03977262279, Final residual = 0.002454002308, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.3198293165, Final residual = 0.0213427002, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.2498323754, Final residual = 0.001403071883, No Iterations 5
+time step continuity errors : sum local = 0.04424721085, global = 0.001713780567, cumulative = 0.003324456579
+ExecutionTime = 0.5 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = -0.991464682
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.388688442e-08
+
+Time = 6
+
+smoothSolver:  Solving for Ux, Initial residual = 0.06935303344, Final residual = 0.0007874185622, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.1489713281, Final residual = 0.009468967376, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.2603637616, Final residual = 0.01936657304, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.1536229691, Final residual = 0.0006535757484, No Iterations 6
+time step continuity errors : sum local = 0.04393067131, global = -0.002163607919, cumulative = 0.00116084866
+ExecutionTime = 0.54 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = -0.6449516099
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.263448794e-08
+
+Time = 7
+
+smoothSolver:  Solving for Ux, Initial residual = 0.07012589874, Final residual = 0.0009558654344, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.1117223857, Final residual = 0.0075626555, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.2033454031, Final residual = 0.0154420584, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.2193281912, Final residual = 0.001610216288, No Iterations 5
+time step continuity errors : sum local = 0.08092766149, global = -0.00140457199, cumulative = -0.0002437233301
+ExecutionTime = 0.59 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3817832039
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.287965655e-08
+
+Time = 8
+
+smoothSolver:  Solving for Ux, Initial residual = 0.05886328475, Final residual = 0.004745293101, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.03926505342, Final residual = 0.002516787564, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.1688096607, Final residual = 0.01193722019, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.2495892789, Final residual = 0.0008279643385, No Iterations 5
+time step continuity errors : sum local = 0.02834831201, global = -0.0005889995171, cumulative = -0.0008327228472
+ExecutionTime = 0.64 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.965274517
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.314308646e-08
+
+Time = 9
+
+smoothSolver:  Solving for Ux, Initial residual = 0.06099437041, Final residual = 0.005320193855, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.08316861069, Final residual = 0.005333650917, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.134870045, Final residual = 0.008951474401, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.1109930915, Final residual = 0.001108009551, No Iterations 4
+time step continuity errors : sum local = 0.06813323823, global = 0.002000719092, cumulative = 0.001167996244
+ExecutionTime = 0.68 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.7944085897
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.397956557e-08
+
+Time = 10
+
+smoothSolver:  Solving for Ux, Initial residual = 0.05459164472, Final residual = 0.005317735062, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.04822932746, Final residual = 0.003247033469, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.1087653961, Final residual = 0.007040605583, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.1082605315, Final residual = 0.0006228006265, No Iterations 6
+time step continuity errors : sum local = 0.03343780499, global = 0.00127958017, cumulative = 0.002447576415
+ExecutionTime = 0.76 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2859685664
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.37466377e-08
+
+Time = 11
+
+smoothSolver:  Solving for Ux, Initial residual = 0.04091365624, Final residual = 0.003382049032, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.01986038282, Final residual = 0.00125080995, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.09877431151, Final residual = 0.006312447962, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.1911506875, Final residual = 0.00127536828, No Iterations 5
+time step continuity errors : sum local = 0.03670463935, global = 0.0005491899224, cumulative = 0.002996766337
+ExecutionTime = 0.82 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.01667931119
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.351072164e-08
+
+Time = 12
+
+smoothSolver:  Solving for Ux, Initial residual = 0.03501839828, Final residual = 0.002546345683, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.04023473481, Final residual = 0.002542623924, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.08842607595, Final residual = 0.005789412616, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.3396409095, Final residual = 0.002065965736, No Iterations 4
+time step continuity errors : sum local = 0.03097648107, global = -0.0003128345698, cumulative = 0.002683931768
+ExecutionTime = 0.86 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.1044939377
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.323228773e-08
+
+Time = 13
+
+smoothSolver:  Solving for Ux, Initial residual = 0.03109937814, Final residual = 0.002712568633, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.02586399765, Final residual = 0.001713095693, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0775155567, Final residual = 0.004925048783, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.245467704, Final residual = 0.001938122862, No Iterations 5
+time step continuity errors : sum local = 0.0361858014, global = -0.000444418222, cumulative = 0.002239513546
+ExecutionTime = 0.91 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3419504088
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.318978621e-08
+
+Time = 14
+
+smoothSolver:  Solving for Ux, Initial residual = 0.02271014876, Final residual = 0.001982160339, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.01291148035, Final residual = 0.0007909194854, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0643811705, Final residual = 0.003945276606, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.1304257265, Final residual = 0.001120632017, No Iterations 4
+time step continuity errors : sum local = 0.03426463922, global = -0.001059128954, cumulative = 0.001180384591
+ExecutionTime = 0.95 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.4655294558
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.299123465e-08
+
+Time = 15
+
+smoothSolver:  Solving for Ux, Initial residual = 0.02104015626, Final residual = 0.001637401181, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.02157054727, Final residual = 0.001369180149, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.05321627728, Final residual = 0.003154097192, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.09053924717, Final residual = 0.0005665299747, No Iterations 4
+time step continuity errors : sum local = 0.02106581059, global = 0.0001240962426, cumulative = 0.001304480834
+ExecutionTime = 0.99 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.4256448858
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.337341639e-08
+
+Time = 16
+
+smoothSolver:  Solving for Ux, Initial residual = 0.02129966538, Final residual = 0.001652849848, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.01426149375, Final residual = 0.0009601353405, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.04602622173, Final residual = 0.002648840222, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.07871111974, Final residual = 0.0004631599264, No Iterations 5
+time step continuity errors : sum local = 0.01635283622, global = 0.0003202965798, cumulative = 0.001624777414
+ExecutionTime = 1.04 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3102654365
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.34367891e-08
+
+Time = 17
+
+smoothSolver:  Solving for Ux, Initial residual = 0.01948850741, Final residual = 0.001495429313, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.007989383642, Final residual = 0.0004642410719, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.04031788632, Final residual = 0.002260595947, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.08197473345, Final residual = 0.000307960705, No Iterations 5
+time step continuity errors : sum local = 0.009109985214, global = 0.0002397753227, cumulative = 0.001864552736
+ExecutionTime = 1.09 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2435901857
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.341078073e-08
+
+Time = 18
+
+smoothSolver:  Solving for Ux, Initial residual = 0.01468294839, Final residual = 0.001036820921, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.01126034817, Final residual = 0.0006958359285, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0353787846, Final residual = 0.001851819336, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.08696212864, Final residual = 0.0003898487533, No Iterations 4
+time step continuity errors : sum local = 0.01021944783, global = -5.316541886e-05, cumulative = 0.001811387318
+ExecutionTime = 1.14 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2601980692
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.331616087e-08
+
+Time = 19
+
+smoothSolver:  Solving for Ux, Initial residual = 0.01116684068, Final residual = 0.0008188809491, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.008180622025, Final residual = 0.0004993061375, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.03006549296, Final residual = 0.001450543237, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.07101972255, Final residual = 0.0003258240266, No Iterations 5
+time step continuity errors : sum local = 0.008844115046, global = -0.0003031718116, cumulative = 0.001508215506
+ExecutionTime = 1.18 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3161803859
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.32354088e-08
+
+Time = 20
+
+smoothSolver:  Solving for Ux, Initial residual = 0.01021969201, Final residual = 0.0007792317676, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.005132011239, Final residual = 0.0002768209373, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.02501650633, Final residual = 0.001140750975, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.05310886152, Final residual = 0.0004297037948, No Iterations 5
+time step continuity errors : sum local = 0.01298897296, global = -5.116238404e-05, cumulative = 0.001457053122
+ExecutionTime = 1.22 s  ClockTime = 1 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.35061388
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.331680785e-08
+
+Time = 21
+
+smoothSolver:  Solving for Ux, Initial residual = 0.009592857993, Final residual = 0.000669617003, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.007071921328, Final residual = 0.0004153156772, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0207165796, Final residual = 0.000954670082, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0434683562, Final residual = 0.0002550678871, No Iterations 4
+time step continuity errors : sum local = 0.008203020545, global = 6.921502307e-05, cumulative = 0.001526268145
+ExecutionTime = 1.27 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.343311664
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.335568975e-08
+
+Time = 22
+
+smoothSolver:  Solving for Ux, Initial residual = 0.009219729704, Final residual = 0.0006130095713, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.005126222581, Final residual = 0.0003155848604, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.01772082139, Final residual = 0.0008536439843, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.03913100433, Final residual = 0.0003527903916, No Iterations 5
+time step continuity errors : sum local = 0.0112301916, global = 7.242693423e-06, cumulative = 0.001533510838
+ExecutionTime = 1.33 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3131635161
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333567269e-08
+
+Time = 23
+
+smoothSolver:  Solving for Ux, Initial residual = 0.008554352544, Final residual = 0.0005620568, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.003856399776, Final residual = 0.0001968713816, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.01544340133, Final residual = 0.00075983409, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0370703084, Final residual = 0.0002090247142, No Iterations 4
+time step continuity errors : sum local = 0.006317567525, global = 0.0001815422556, cumulative = 0.001715053094
+ExecutionTime = 1.38 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2959584282
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.339197145e-08
+
+Time = 24
+
+smoothSolver:  Solving for Ux, Initial residual = 0.00729744711, Final residual = 0.0004756479846, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.004074054614, Final residual = 0.0002242230022, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.01326895231, Final residual = 0.0006412019323, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0353028447, Final residual = 0.0002149891385, No Iterations 4
+time step continuity errors : sum local = 0.006294169631, global = -6.825051831e-05, cumulative = 0.001646802576
+ExecutionTime = 1.44 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.2990000904
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.331128838e-08
+
+Time = 25
+
+smoothSolver:  Solving for Ux, Initial residual = 0.005674120642, Final residual = 0.000367693893, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.00331552386, Final residual = 0.0001725831324, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.01139730226, Final residual = 0.0005189282286, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.03067953385, Final residual = 0.0001907375562, No Iterations 4
+time step continuity errors : sum local = 0.00560154038, global = -0.0001241090813, cumulative = 0.001522693494
+ExecutionTime = 1.5 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3124895502
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.329324607e-08
+
+Time = 26
+
+smoothSolver:  Solving for Ux, Initial residual = 0.004702013713, Final residual = 0.0002926934247, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.002390026403, Final residual = 0.0001184478929, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.009896311818, Final residual = 0.0004157333006, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.026678563, Final residual = 0.0001325752448, No Iterations 4
+time step continuity errors : sum local = 0.003978597493, global = -4.275443874e-05, cumulative = 0.001479939056
+ExecutionTime = 1.54 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3218719171
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.331952362e-08
+
+Time = 27
+
+smoothSolver:  Solving for Ux, Initial residual = 0.004567074354, Final residual = 0.0002740137471, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.002592325068, Final residual = 0.0001392301982, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.008606249439, Final residual = 0.0003471359117, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.02343145246, Final residual = 0.0002203181299, No Iterations 3
+time step continuity errors : sum local = 0.006721536656, global = -7.127590298e-05, cumulative = 0.001408663153
+ExecutionTime = 1.58 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3210853388
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.331031118e-08
+
+Time = 28
+
+smoothSolver:  Solving for Ux, Initial residual = 0.004540626217, Final residual = 0.0002674942612, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.002081362438, Final residual = 0.0001090787762, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.007704610446, Final residual = 0.0003162890658, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0210312888, Final residual = 0.0001168891946, No Iterations 4
+time step continuity errors : sum local = 0.003562390189, global = 4.484456995e-05, cumulative = 0.001453507723
+ExecutionTime = 1.62 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3145674031
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33478181e-08
+
+Time = 29
+
+smoothSolver:  Solving for Ux, Initial residual = 0.004151552015, Final residual = 0.0002455091517, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001872899147, Final residual = 8.870736096e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.007077798296, Final residual = 0.0003009197332, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01942777734, Final residual = 9.415788503e-05, No Iterations 4
+time step continuity errors : sum local = 0.00284168915, global = 3.713724187e-05, cumulative = 0.001490644965
+ExecutionTime = 1.64 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3093266598
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.334532863e-08
+
+Time = 30
+
+smoothSolver:  Solving for Ux, Initial residual = 0.003538853305, Final residual = 0.0002101634994, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001835476896, Final residual = 8.625331147e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.006411241843, Final residual = 0.0002795654558, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01787086012, Final residual = 0.0001557371717, No Iterations 3
+time step continuity errors : sum local = 0.004657592479, global = 9.683633259e-05, cumulative = 0.001587481297
+ExecutionTime = 1.68 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3094301826
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.336461144e-08
+
+Time = 31
+
+smoothSolver:  Solving for Ux, Initial residual = 0.002921292897, Final residual = 0.0001709648327, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001545041242, Final residual = 7.099393827e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.005650900126, Final residual = 0.0002507563279, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01570441449, Final residual = 7.985424094e-05, No Iterations 4
+time step continuity errors : sum local = 0.002387167646, global = 2.786635412e-06, cumulative = 0.001590267933
+ExecutionTime = 1.72 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3118112639
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333423338e-08
+
+Time = 32
+
+smoothSolver:  Solving for Ux, Initial residual = 0.002473204748, Final residual = 0.0001416149242, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001296566586, Final residual = 5.900184808e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.005009180047, Final residual = 0.0002231070168, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01409520077, Final residual = 6.410198721e-05, No Iterations 4
+time step continuity errors : sum local = 0.001921414272, global = -2.916775753e-06, cumulative = 0.001587351157
+ExecutionTime = 1.75 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3146339228
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333239118e-08
+
+Time = 33
+
+smoothSolver:  Solving for Ux, Initial residual = 0.002357543585, Final residual = 0.0001316695162, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001165022306, Final residual = 5.558951448e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.004423111118, Final residual = 0.0001969489787, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0127847552, Final residual = 6.76891247e-05, No Iterations 4
+time step continuity errors : sum local = 0.002037724651, global = -4.499162948e-05, cumulative = 0.001542359527
+ExecutionTime = 1.79 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3150923968
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.3318801e-08
+
+Time = 34
+
+smoothSolver:  Solving for Ux, Initial residual = 0.00232452673, Final residual = 0.0001290938582, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.001041201908, Final residual = 4.992740437e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.003930516951, Final residual = 0.0001739328347, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01152210985, Final residual = 5.14974888e-05, No Iterations 4
+time step continuity errors : sum local = 0.001552678671, global = -2.034546168e-05, cumulative = 0.001522014066
+ExecutionTime = 1.82 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3145007818
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.332676172e-08
+
+Time = 35
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0021572725, Final residual = 0.0001205407269, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0009615925116, Final residual = 4.509976967e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.003513100281, Final residual = 0.0001535233708, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.01030057352, Final residual = 4.760391041e-05, No Iterations 4
+time step continuity errors : sum local = 0.001434800324, global = -1.426133907e-06, cumulative = 0.001520587932
+ExecutionTime = 1.85 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3133530841
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333287266e-08
+
+Time = 36
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001868037139, Final residual = 0.0001063988671, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0008976188625, Final residual = 4.144622403e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.003167596361, Final residual = 0.0001372879611, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.009414883198, Final residual = 3.926618955e-05, No Iterations 4
+time step continuity errors : sum local = 0.001182176108, global = 2.73483015e-05, cumulative = 0.001547936233
+ExecutionTime = 1.89 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3127804085
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33421668e-08
+
+Time = 37
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001581597006, Final residual = 8.95007666e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0008103810395, Final residual = 3.723956916e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.002857126302, Final residual = 0.0001252110096, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.00858695974, Final residual = 6.93221468e-05, No Iterations 3
+time step continuity errors : sum local = 0.002085194145, global = 2.47112512e-05, cumulative = 0.001572647484
+ExecutionTime = 1.92 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3127978572
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.334131503e-08
+
+Time = 38
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001403419377, Final residual = 7.818595548e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0007238033271, Final residual = 3.365199693e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.002570970338, Final residual = 0.0001154889194, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.007714763119, Final residual = 3.845259114e-05, No Iterations 4
+time step continuity errors : sum local = 0.001156767967, global = 1.311943351e-05, cumulative = 0.001585766918
+ExecutionTime = 1.96 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3132372828
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333757088e-08
+
+Time = 39
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001321746667, Final residual = 7.276098285e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0006492002045, Final residual = 3.03397026e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.002330790322, Final residual = 0.0001062772778, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.007073466453, Final residual = 6.746817012e-05, No Iterations 3
+time step continuity errors : sum local = 0.002030581833, global = -3.26988128e-05, cumulative = 0.001553068105
+ExecutionTime = 1.99 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3136082013
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.332277158e-08
+
+Time = 40
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001283776542, Final residual = 7.144397916e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0005854458073, Final residual = 2.757004729e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.002116909998, Final residual = 9.739806538e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.006483896369, Final residual = 5.509240315e-05, No Iterations 3
+time step continuity errors : sum local = 0.001659384716, global = -3.97454859e-05, cumulative = 0.001513322619
+ExecutionTime = 2.02 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140896806
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.332049551e-08
+
+Time = 41
+
+smoothSolver:  Solving for Ux, Initial residual = 0.00118467733, Final residual = 6.532493403e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0005220706283, Final residual = 2.464699963e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001921235427, Final residual = 8.787541645e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.005855876191, Final residual = 4.7733587e-05, No Iterations 3
+time step continuity errors : sum local = 0.001439526083, global = -2.152614347e-05, cumulative = 0.001491796476
+ExecutionTime = 2.06 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141790852
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.332638036e-08
+
+Time = 42
+
+smoothSolver:  Solving for Ux, Initial residual = 0.001046694036, Final residual = 5.827010981e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.000473045601, Final residual = 2.24889491e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001741055163, Final residual = 7.979961322e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.005270885725, Final residual = 4.754072879e-05, No Iterations 3
+time step continuity errors : sum local = 0.001434397709, global = -1.017228852e-06, cumulative = 0.001490779247
+ExecutionTime = 2.09 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140715545
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333300474e-08
+
+Time = 43
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0009067796712, Final residual = 5.022282363e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0004344464736, Final residual = 2.070689368e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001580598425, Final residual = 7.327429739e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.004814313763, Final residual = 4.166084388e-05, No Iterations 3
+time step continuity errors : sum local = 0.001257130546, global = 4.371373547e-06, cumulative = 0.00149515062
+ExecutionTime = 2.12 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3138078842
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333474525e-08
+
+Time = 44
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0008091561069, Final residual = 4.443890335e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0004025442084, Final residual = 1.917595944e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001436381953, Final residual = 6.774660132e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.004417771691, Final residual = 2.712351467e-05, No Iterations 3
+time step continuity errors : sum local = 0.0008182133022, global = 9.427397137e-06, cumulative = 0.001504578018
+ExecutionTime = 2.16 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3137112967
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333637835e-08
+
+Time = 45
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0007546725141, Final residual = 4.172877264e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0003642527665, Final residual = 1.734788032e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001299068302, Final residual = 6.222021309e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.004031886883, Final residual = 2.505353114e-05, No Iterations 3
+time step continuity errors : sum local = 0.0007556546808, global = 6.113510691e-06, cumulative = 0.001510691528
+ExecutionTime = 2.2 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3137235566
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333530796e-08
+
+Time = 46
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000717092348, Final residual = 4.001038223e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0003206483057, Final residual = 1.541837283e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001177063103, Final residual = 5.702735665e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.003700345499, Final residual = 2.617568583e-05, No Iterations 3
+time step continuity errors : sum local = 0.0007894764335, global = 1.090241496e-05, cumulative = 0.001521593943
+ExecutionTime = 2.23 s  ClockTime = 2 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3138993152
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333685478e-08
+
+Time = 47
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0006636635946, Final residual = 3.689684448e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0002860740071, Final residual = 1.36269968e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.001077070345, Final residual = 5.228426126e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.003365749855, Final residual = 2.315761313e-05, No Iterations 3
+time step continuity errors : sum local = 0.0006986742059, global = -3.275767898e-06, cumulative = 0.001518318175
+ExecutionTime = 2.26 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140030449
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333227523e-08
+
+Time = 48
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0005985350265, Final residual = 3.331145872e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0002632767138, Final residual = 1.229583037e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0009870424847, Final residual = 4.832761966e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.003032442308, Final residual = 2.253317136e-05, No Iterations 3
+time step continuity errors : sum local = 0.0006800648551, global = -7.538569014e-06, cumulative = 0.001510779606
+ExecutionTime = 2.31 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141063334
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333089834e-08
+
+Time = 49
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0005256661606, Final residual = 2.900414696e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0002420343298, Final residual = 1.109275207e-05, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.000897610866, Final residual = 4.448519015e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.002723609479, Final residual = 1.822116008e-05, No Iterations 3
+time step continuity errors : sum local = 0.0005501007017, global = -7.181498032e-06, cumulative = 0.001503598108
+ExecutionTime = 2.34 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141790958
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333101368e-08
+
+Time = 50
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0004649893241, Final residual = 2.517814332e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0002206957047, Final residual = 9.991689272e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0008099369704, Final residual = 4.062316411e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.002476650398, Final residual = 1.097132871e-05, No Iterations 3
+time step continuity errors : sum local = 0.0003313118744, global = -4.680277014e-06, cumulative = 0.001498917831
+ExecutionTime = 2.38 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141826985
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333182157e-08
+
+Time = 51
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0004215700798, Final residual = 2.256976392e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001963189397, Final residual = 8.875799946e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0007277551537, Final residual = 3.67021726e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.002237741705, Final residual = 9.567584134e-06, No Iterations 3
+time step continuity errors : sum local = 0.0002889202271, global = 3.913051611e-06, cumulative = 0.001502830883
+ExecutionTime = 2.41 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141859485
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333459722e-08
+
+Time = 52
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0003898718787, Final residual = 2.071125002e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001759147802, Final residual = 7.941319718e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0006552297424, Final residual = 3.297348108e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001996522195, Final residual = 1.077707146e-05, No Iterations 3
+time step continuity errors : sum local = 0.0003254236438, global = 9.787942639e-06, cumulative = 0.001512618826
+ExecutionTime = 2.45 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141918807
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333649481e-08
+
+Time = 53
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0003577600688, Final residual = 1.89086452e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001620216817, Final residual = 7.151893428e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.000589669255, Final residual = 2.953055927e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001775867345, Final residual = 1.093580316e-05, No Iterations 3
+time step continuity errors : sum local = 0.0003301955596, global = 1.07515628e-05, cumulative = 0.001523370388
+ExecutionTime = 2.48 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141892706
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333680605e-08
+
+Time = 54
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0003211679827, Final residual = 1.69119458e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001482021932, Final residual = 6.444117461e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0005281271901, Final residual = 2.622491176e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001586939809, Final residual = 1.010093423e-05, No Iterations 3
+time step continuity errors : sum local = 0.0003049511252, global = 8.768106208e-06, cumulative = 0.001532138495
+ExecutionTime = 2.52 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141672871
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33361654e-08
+
+Time = 55
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0002826347106, Final residual = 1.481254932e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001342426085, Final residual = 5.848840639e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.000469795839, Final residual = 2.298209652e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001420158544, Final residual = 6.968899415e-06, No Iterations 3
+time step continuity errors : sum local = 0.0002103543987, global = 4.819094909e-06, cumulative = 0.001536957589
+ExecutionTime = 2.55 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141501232
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333488987e-08
+
+Time = 56
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0002473548966, Final residual = 1.284220325e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001205975633, Final residual = 5.39304646e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0004137431329, Final residual = 1.98021798e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001268055424, Final residual = 5.616004221e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001694863198, global = 2.8900189e-07, cumulative = 0.001537246591
+ExecutionTime = 2.58 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141496676
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333342665e-08
+
+Time = 57
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0002194703927, Final residual = 1.13116585e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001093465525, Final residual = 5.063903986e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0003628622804, Final residual = 1.684478285e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001146649692, Final residual = 6.931391463e-06, No Iterations 3
+time step continuity errors : sum local = 0.0002091510168, global = -9.021271309e-07, cumulative = 0.001536344464
+ExecutionTime = 2.61 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141609596
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333304191e-08
+
+Time = 58
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001991600969, Final residual = 1.012644436e-05, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0001026600771, Final residual = 4.8759378e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0003198123009, Final residual = 1.430614075e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.001055887148, Final residual = 7.949422734e-06, No Iterations 3
+time step continuity errors : sum local = 0.0002398363683, global = 3.389838513e-07, cumulative = 0.001536683448
+ExecutionTime = 2.64 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314191265
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333344279e-08
+
+Time = 59
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001818792999, Final residual = 9.136008354e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 9.625055973e-05, Final residual = 4.691180447e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0002854245792, Final residual = 1.251297536e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0009849005145, Final residual = 6.248183678e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001884926791, global = -1.300714029e-06, cumulative = 0.001535382734
+ExecutionTime = 2.67 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3142171772
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333291317e-08
+
+Time = 60
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001638477093, Final residual = 8.279272885e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 8.779794227e-05, Final residual = 4.410705663e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0002580548442, Final residual = 1.136847145e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0009266975857, Final residual = 3.643762717e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001099128768, global = -1.363799384e-06, cumulative = 0.001534018935
+ExecutionTime = 2.7 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3142220239
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333289279e-08
+
+Time = 61
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001455546103, Final residual = 7.417267222e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.858589299e-05, Final residual = 4.075431106e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0002369783297, Final residual = 1.064306341e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0008777623647, Final residual = 3.457809338e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001042870457, global = 7.10537923e-07, cumulative = 0.001534729473
+ExecutionTime = 2.74 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3142165314
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33335628e-08
+
+Time = 62
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001301519478, Final residual = 6.732736048e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.119397587e-05, Final residual = 3.785488929e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.000219465381, Final residual = 1.029454468e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0008257779287, Final residual = 4.028032654e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001214610365, global = -7.879489102e-08, cumulative = 0.001534650678
+ExecutionTime = 2.77 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.31417911
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333330785e-08
+
+Time = 63
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001184547662, Final residual = 6.295481726e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.536734165e-05, Final residual = 3.530816623e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0002043115135, Final residual = 1.008433089e-05, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000770175802, Final residual = 3.663542995e-06, No Iterations 3
+time step continuity errors : sum local = 0.0001104428624, global = 3.975862984e-06, cumulative = 0.001538626541
+ExecutionTime = 2.8 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141441386
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33346175e-08
+
+Time = 64
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001111238322, Final residual = 6.123346754e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.004277124e-05, Final residual = 3.260073545e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001914438777, Final residual = 9.93597841e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000720132744, Final residual = 2.68499382e-06, No Iterations 3
+time step continuity errors : sum local = 8.092368452e-05, global = 3.76005505e-06, cumulative = 0.001542386596
+ExecutionTime = 2.84 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141362576
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33345478e-08
+
+Time = 65
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0001057410797, Final residual = 5.987172298e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.400901442e-05, Final residual = 2.940154267e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001797693754, Final residual = 9.697501015e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0006766324767, Final residual = 6.355660909e-06, No Iterations 2
+time step continuity errors : sum local = 0.0001915256837, global = 2.697393822e-06, cumulative = 0.00154508399
+ExecutionTime = 2.86 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.31413869
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333420456e-08
+
+Time = 66
+
+smoothSolver:  Solving for Ux, Initial residual = 9.881405523e-05, Final residual = 5.73505497e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.752485296e-05, Final residual = 2.578046586e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001680239896, Final residual = 9.420436358e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0006289235724, Final residual = 5.886545242e-06, No Iterations 2
+time step continuity errors : sum local = 0.0001773711235, global = 4.991284862e-06, cumulative = 0.001550075274
+ExecutionTime = 2.9 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141413686
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333494549e-08
+
+Time = 67
+
+smoothSolver:  Solving for Ux, Initial residual = 9.173082538e-05, Final residual = 5.420012538e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.205635488e-05, Final residual = 2.259638157e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001560131478, Final residual = 9.051887955e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0005778827103, Final residual = 2.226254437e-06, No Iterations 3
+time step continuity errors : sum local = 6.707445003e-05, global = 1.858817611e-06, cumulative = 0.001551934092
+ExecutionTime = 2.94 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141353016
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33339337e-08
+
+Time = 68
+
+smoothSolver:  Solving for Ux, Initial residual = 8.463357586e-05, Final residual = 5.065818586e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.755174375e-05, Final residual = 1.989653315e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001439790929, Final residual = 8.620717996e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0005309761301, Final residual = 5.04423944e-06, No Iterations 2
+time step continuity errors : sum local = 0.0001519645232, global = 5.467323233e-06, cumulative = 0.001557401415
+ExecutionTime = 2.97 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141341279
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333509925e-08
+
+Time = 69
+
+smoothSolver:  Solving for Ux, Initial residual = 7.757850707e-05, Final residual = 4.683740346e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.374365048e-05, Final residual = 1.747335657e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001322599219, Final residual = 8.066772154e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.00048670287, Final residual = 2.330261895e-06, No Iterations 3
+time step continuity errors : sum local = 7.019681914e-05, global = 3.323082982e-07, cumulative = 0.001557733724
+ExecutionTime = 3 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3141018834
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333344064e-08
+
+Time = 70
+
+smoothSolver:  Solving for Ux, Initial residual = 7.245799609e-05, Final residual = 4.404312258e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.043879213e-05, Final residual = 1.532483778e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.00012115724, Final residual = 7.423742023e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0004415057996, Final residual = 4.129972569e-06, No Iterations 2
+time step continuity errors : sum local = 0.0001243981461, global = 1.309830164e-06, cumulative = 0.001559043554
+ExecutionTime = 3.04 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140974059
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333375638e-08
+
+Time = 71
+
+smoothSolver:  Solving for Ux, Initial residual = 6.80087963e-05, Final residual = 4.150707569e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.713030632e-05, Final residual = 1.324579342e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001107230827, Final residual = 6.784066948e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0004006095024, Final residual = 1.781011239e-06, No Iterations 3
+time step continuity errors : sum local = 5.364282147e-05, global = 4.511672585e-07, cumulative = 0.001559494721
+ExecutionTime = 3.08 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140699956
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333347903e-08
+
+Time = 72
+
+smoothSolver:  Solving for Ux, Initial residual = 6.308364056e-05, Final residual = 3.809621982e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.438009951e-05, Final residual = 1.150101466e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0001008613387, Final residual = 6.122561723e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0003620486371, Final residual = 3.270912254e-06, No Iterations 2
+time step continuity errors : sum local = 9.851102856e-05, global = 1.487757701e-07, cumulative = 0.001559643497
+ExecutionTime = 3.12 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140692108
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333338135e-08
+
+Time = 73
+
+smoothSolver:  Solving for Ux, Initial residual = 5.705594275e-05, Final residual = 3.406281093e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.189821209e-05, Final residual = 1.004311846e-06, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 9.169466597e-05, Final residual = 5.510444378e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0003243862713, Final residual = 3.207295916e-06, No Iterations 2
+time step continuity errors : sum local = 9.659387425e-05, global = 1.206367174e-06, cumulative = 0.001560849864
+ExecutionTime = 3.15 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140704988
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333372296e-08
+
+Time = 74
+
+smoothSolver:  Solving for Ux, Initial residual = 5.068096062e-05, Final residual = 2.966151e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.987034652e-05, Final residual = 8.938495249e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 8.319751413e-05, Final residual = 4.901744271e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0002878652919, Final residual = 1.044322013e-06, No Iterations 3
+time step continuity errors : sum local = 3.145168809e-05, global = 9.944630312e-07, cumulative = 0.001561844327
+ExecutionTime = 3.19 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140727759
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333365451e-08
+
+Time = 75
+
+smoothSolver:  Solving for Ux, Initial residual = 4.536189393e-05, Final residual = 2.580900277e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.814733929e-05, Final residual = 8.129289773e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.519138638e-05, Final residual = 4.300269959e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0002550237787, Final residual = 9.543265803e-07, No Iterations 3
+time step continuity errors : sum local = 2.874154107e-05, global = 8.916015634e-07, cumulative = 0.001562735929
+ExecutionTime = 3.23 s  ClockTime = 3 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140727173
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333362129e-08
+
+Time = 76
+
+smoothSolver:  Solving for Ux, Initial residual = 4.085912904e-05, Final residual = 2.278536004e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.664612317e-05, Final residual = 7.434559925e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.790240112e-05, Final residual = 3.730365486e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0002262732286, Final residual = 9.293887945e-07, No Iterations 3
+time step continuity errors : sum local = 2.799073896e-05, global = 9.999497969e-08, cumulative = 0.001562835923
+ExecutionTime = 3.26 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140637148
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333656e-08
+
+Time = 77
+
+smoothSolver:  Solving for Ux, Initial residual = 3.696464535e-05, Final residual = 2.017867748e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.527494067e-05, Final residual = 6.788830366e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.132244337e-05, Final residual = 3.207804672e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0002009881817, Final residual = 8.331178078e-07, No Iterations 3
+time step continuity errors : sum local = 2.509126402e-05, global = 8.543959481e-07, cumulative = 0.001563690319
+ExecutionTime = 3.29 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140555043
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333360927e-08
+
+Time = 78
+
+smoothSolver:  Solving for Ux, Initial residual = 3.34075372e-05, Final residual = 1.776678166e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.408523543e-05, Final residual = 6.279946562e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.563924701e-05, Final residual = 2.775435443e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001792209256, Final residual = 7.009121689e-07, No Iterations 3
+time step continuity errors : sum local = 2.110946252e-05, global = 1.95219514e-07, cumulative = 0.001563885539
+ExecutionTime = 3.33 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140522684
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333339636e-08
+
+Time = 79
+
+smoothSolver:  Solving for Ux, Initial residual = 2.957182384e-05, Final residual = 1.543610015e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.29488411e-05, Final residual = 5.840969842e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.086814095e-05, Final residual = 2.467264933e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001605865414, Final residual = 5.675323663e-07, No Iterations 3
+time step continuity errors : sum local = 1.709259299e-05, global = -3.845604346e-07, cumulative = 0.001563500979
+ExecutionTime = 3.37 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508395
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333320909e-08
+
+Time = 80
+
+smoothSolver:  Solving for Ux, Initial residual = 2.568705149e-05, Final residual = 1.311762342e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.193140479e-05, Final residual = 5.447286268e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.675497521e-05, Final residual = 2.248291802e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001448567509, Final residual = 6.700238165e-07, No Iterations 3
+time step continuity errors : sum local = 2.017967291e-05, global = -9.396834644e-07, cumulative = 0.001562561295
+ExecutionTime = 3.41 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140519418
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333302978e-08
+
+Time = 81
+
+smoothSolver:  Solving for Ux, Initial residual = 2.208713108e-05, Final residual = 1.10009255e-06, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.099841321e-05, Final residual = 5.094910807e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.287304636e-05, Final residual = 2.063243437e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001309953566, Final residual = 5.763180241e-07, No Iterations 3
+time step continuity errors : sum local = 1.735783245e-05, global = -1.027768459e-06, cumulative = 0.001561533527
+ExecutionTime = 3.44 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314054824
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333300133e-08
+
+Time = 82
+
+smoothSolver:  Solving for Ux, Initial residual = 1.934495661e-05, Final residual = 9.381023977e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.012417759e-05, Final residual = 4.749077633e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.92296889e-05, Final residual = 1.881376442e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001185606336, Final residual = 3.773594866e-07, No Iterations 3
+time step continuity errors : sum local = 1.136578561e-05, global = -3.466528484e-07, cumulative = 0.001561186874
+ExecutionTime = 3.47 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140553767
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333322133e-08
+
+Time = 83
+
+smoothSolver:  Solving for Ux, Initial residual = 1.737576535e-05, Final residual = 8.425133557e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 9.232909481e-06, Final residual = 4.371243468e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.577632196e-05, Final residual = 1.709202599e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0001072546387, Final residual = 1.060475099e-06, No Iterations 2
+time step continuity errors : sum local = 3.194123919e-05, global = 8.686880145e-07, cumulative = 0.001562055562
+ExecutionTime = 3.51 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140560521
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333361389e-08
+
+Time = 84
+
+smoothSolver:  Solving for Ux, Initial residual = 1.565515239e-05, Final residual = 7.626618379e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 8.377085521e-06, Final residual = 3.976680802e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.256365847e-05, Final residual = 1.554061719e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 9.688211165e-05, Final residual = 6.223575722e-07, No Iterations 3
+time step continuity errors : sum local = 1.874548145e-05, global = 1.869648915e-07, cumulative = 0.001562242527
+ExecutionTime = 3.55 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140490343
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333339369e-08
+
+Time = 85
+
+smoothSolver:  Solving for Ux, Initial residual = 1.436772178e-05, Final residual = 7.131054523e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.593866244e-06, Final residual = 3.570512495e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.972804851e-05, Final residual = 1.419825649e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 8.704321129e-05, Final residual = 8.669709112e-07, No Iterations 2
+time step continuity errors : sum local = 2.611329232e-05, global = 7.16245913e-07, cumulative = 0.001562958773
+ExecutionTime = 3.57 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140492047
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333356465e-08
+
+Time = 86
+
+smoothSolver:  Solving for Ux, Initial residual = 1.290509179e-05, Final residual = 6.587430891e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.879879627e-06, Final residual = 3.216950865e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.709987102e-05, Final residual = 1.303144224e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 7.845058619e-05, Final residual = 4.094119147e-07, No Iterations 3
+time step continuity errors : sum local = 1.233164623e-05, global = 4.351349531e-07, cumulative = 0.001563393908
+ExecutionTime = 3.61 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140460159
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333347385e-08
+
+Time = 87
+
+smoothSolver:  Solving for Ux, Initial residual = 1.164160331e-05, Final residual = 6.13520432e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.242826483e-06, Final residual = 2.918898935e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.462900809e-05, Final residual = 1.197041105e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 7.106374455e-05, Final residual = 7.05923549e-07, No Iterations 2
+time step continuity errors : sum local = 2.126269596e-05, global = -1.465515387e-07, cumulative = 0.001563247356
+ExecutionTime = 3.64 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140454658
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333328596e-08
+
+Time = 88
+
+smoothSolver:  Solving for Ux, Initial residual = 1.04192356e-05, Final residual = 5.615186249e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.621261433e-06, Final residual = 2.654205583e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.222156289e-05, Final residual = 1.089105279e-06, No Iterations 1
+GAMG:  Solving for p, Initial residual = 6.476305412e-05, Final residual = 6.460764514e-07, No Iterations 2
+time step continuity errors : sum local = 1.946022428e-05, global = -4.200431619e-07, cumulative = 0.001562827313
+ExecutionTime = 3.67 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140449142
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333319763e-08
+
+Time = 89
+
+smoothSolver:  Solving for Ux, Initial residual = 9.482774252e-06, Final residual = 5.20799983e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.065989553e-06, Final residual = 2.424819056e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.991605484e-05, Final residual = 9.775782109e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 5.880310182e-05, Final residual = 4.007130031e-07, No Iterations 3
+time step continuity errors : sum local = 1.206980597e-05, global = -2.928546962e-07, cumulative = 0.001562534458
+ExecutionTime = 3.7 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140487454
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333323871e-08
+
+Time = 90
+
+smoothSolver:  Solving for Ux, Initial residual = 8.950596236e-06, Final residual = 5.079069487e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.623265929e-06, Final residual = 2.213346852e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.778045787e-05, Final residual = 8.685594797e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 5.355630924e-05, Final residual = 2.73754297e-07, No Iterations 3
+time step continuity errors : sum local = 8.245818896e-06, global = -5.462636159e-07, cumulative = 0.001561988195
+ExecutionTime = 3.74 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314051688
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333315686e-08
+
+Time = 91
+
+smoothSolver:  Solving for Ux, Initial residual = 8.355148942e-06, Final residual = 4.820611169e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.211865107e-06, Final residual = 2.014811273e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.584122751e-05, Final residual = 7.712324542e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.897992952e-05, Final residual = 4.387969193e-07, No Iterations 2
+time step continuity errors : sum local = 1.321727751e-05, global = 3.688626654e-07, cumulative = 0.001562357057
+ExecutionTime = 3.78 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140517343
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333345244e-08
+
+Time = 92
+
+smoothSolver:  Solving for Ux, Initial residual = 7.613397926e-06, Final residual = 4.434219677e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.788598062e-06, Final residual = 1.817141083e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.415534319e-05, Final residual = 6.935783185e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.459251554e-05, Final residual = 2.536139438e-07, No Iterations 3
+time step continuity errors : sum local = 7.639291975e-06, global = -2.116205631e-07, cumulative = 0.001562145437
+ExecutionTime = 3.81 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140488885
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333326495e-08
+
+Time = 93
+
+smoothSolver:  Solving for Ux, Initial residual = 7.003302994e-06, Final residual = 4.012980447e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.388028434e-06, Final residual = 1.628688196e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.272679015e-05, Final residual = 6.335574684e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.0497732e-05, Final residual = 3.828584043e-07, No Iterations 2
+time step continuity errors : sum local = 1.15323927e-05, global = 2.987738512e-07, cumulative = 0.00156244421
+ExecutionTime = 3.84 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140490665
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33334298e-08
+
+Time = 94
+
+smoothSolver:  Solving for Ux, Initial residual = 6.266955347e-06, Final residual = 3.495024221e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.044524379e-06, Final residual = 1.456727905e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.146083716e-05, Final residual = 5.808517388e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.660955571e-05, Final residual = 2.479482215e-07, No Iterations 3
+time step continuity errors : sum local = 7.468672277e-06, global = 1.709909566e-07, cumulative = 0.001562615201
+ExecutionTime = 3.87 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140467334
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333338853e-08
+
+Time = 95
+
+smoothSolver:  Solving for Ux, Initial residual = 5.667523147e-06, Final residual = 3.131060623e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.739288874e-06, Final residual = 1.327279234e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.033737921e-05, Final residual = 5.365133192e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.302620905e-05, Final residual = 3.215473627e-07, No Iterations 2
+time step continuity errors : sum local = 9.685609241e-06, global = -1.303999813e-07, cumulative = 0.001562484801
+ExecutionTime = 3.91 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140468301
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333329118e-08
+
+Time = 96
+
+smoothSolver:  Solving for Ux, Initial residual = 5.086493518e-06, Final residual = 2.834852028e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.466452582e-06, Final residual = 1.21376823e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 9.306579079e-06, Final residual = 4.892868327e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.987050163e-05, Final residual = 2.822971763e-07, No Iterations 2
+time step continuity errors : sum local = 8.503348164e-06, global = -3.021374095e-07, cumulative = 0.001562182664
+ExecutionTime = 3.94 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140468758
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333323571e-08
+
+Time = 97
+
+smoothSolver:  Solving for Ux, Initial residual = 4.677721082e-06, Final residual = 2.658715238e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.230473406e-06, Final residual = 1.124697345e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 8.383420917e-06, Final residual = 4.453222822e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.720602009e-05, Final residual = 2.145610074e-07, No Iterations 3
+time step continuity errors : sum local = 6.463019226e-06, global = 5.69243154e-08, cumulative = 0.001562239588
+ExecutionTime = 3.97 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140502191
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333335169e-08
+
+Time = 98
+
+smoothSolver:  Solving for Ux, Initial residual = 4.389768303e-06, Final residual = 2.557371749e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.041999249e-06, Final residual = 1.036151035e-07, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.573009872e-06, Final residual = 4.03766419e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.484829613e-05, Final residual = 2.249989243e-07, No Iterations 2
+time step continuity errors : sum local = 6.777472552e-06, global = -4.297958612e-08, cumulative = 0.001562196609
+ExecutionTime = 4 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140501209
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333331942e-08
+
+Time = 99
+
+smoothSolver:  Solving for Ux, Initial residual = 4.133359875e-06, Final residual = 2.511115988e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.840782408e-06, Final residual = 9.352040106e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.878749704e-06, Final residual = 3.685288577e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.305452608e-05, Final residual = 1.146985076e-07, No Iterations 3
+time step continuity errors : sum local = 3.454985868e-06, global = -1.572978294e-07, cumulative = 0.001562039311
+ExecutionTime = 4.04 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505525
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333328249e-08
+
+Time = 100
+
+smoothSolver:  Solving for Ux, Initial residual = 3.875706664e-06, Final residual = 2.390812693e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.681882809e-06, Final residual = 8.478878921e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.272702833e-06, Final residual = 3.369979235e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.138743154e-05, Final residual = 8.650391927e-08, No Iterations 3
+time step continuity errors : sum local = 2.605710753e-06, global = -1.091894336e-07, cumulative = 0.001561930121
+ExecutionTime = 4.07 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505049
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333329803e-08
+
+Time = 101
+
+smoothSolver:  Solving for Ux, Initial residual = 3.537284712e-06, Final residual = 2.158412867e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.531515682e-06, Final residual = 7.755386519e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.724968981e-06, Final residual = 3.083070368e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.946404712e-05, Final residual = 1.546474379e-07, No Iterations 2
+time step continuity errors : sum local = 4.658373313e-06, global = 1.148736583e-07, cumulative = 0.001562044995
+ExecutionTime = 4.11 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140504516
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333704e-08
+
+Time = 102
+
+smoothSolver:  Solving for Ux, Initial residual = 3.109454378e-06, Final residual = 1.838017068e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.379825042e-06, Final residual = 7.007059127e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.229283824e-06, Final residual = 2.816049181e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.736967253e-05, Final residual = 1.486753175e-07, No Iterations 2
+time step continuity errors : sum local = 4.478483337e-06, global = 1.236900584e-07, cumulative = 0.001562168685
+ExecutionTime = 4.14 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140504188
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333337325e-08
+
+Time = 103
+
+smoothSolver:  Solving for Ux, Initial residual = 2.704076821e-06, Final residual = 1.525464664e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.243043857e-06, Final residual = 6.312211888e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.771260853e-06, Final residual = 2.575537807e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.553905413e-05, Final residual = 9.280591772e-08, No Iterations 3
+time step continuity errors : sum local = 2.795557152e-06, global = 8.063864331e-09, cumulative = 0.001562176749
+ExecutionTime = 4.17 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140487416
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333359e-08
+
+Time = 104
+
+smoothSolver:  Solving for Ux, Initial residual = 2.393918805e-06, Final residual = 1.336213813e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.125232526e-06, Final residual = 5.810937452e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.346256832e-06, Final residual = 2.362932516e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.392192574e-05, Final residual = 1.246859784e-07, No Iterations 2
+time step continuity errors : sum local = 3.755862284e-06, global = -1.031600142e-07, cumulative = 0.001562073589
+ExecutionTime = 4.21 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140488013
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333329998e-08
+
+Time = 105
+
+smoothSolver:  Solving for Ux, Initial residual = 2.169160999e-06, Final residual = 1.244493581e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.018403514e-06, Final residual = 5.210913928e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.949645738e-06, Final residual = 2.154865969e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.244456399e-05, Final residual = 7.30852788e-08, No Iterations 3
+time step continuity errors : sum local = 2.201519149e-06, global = -1.33963057e-08, cumulative = 0.001562060193
+ExecutionTime = 4.24 s  ClockTime = 4 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140497509
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332897e-08
+
+Time = 106
+
+smoothSolver:  Solving for Ux, Initial residual = 2.021780066e-06, Final residual = 1.178474156e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 9.154062632e-07, Final residual = 4.668131292e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.577698202e-06, Final residual = 1.953904005e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.122312029e-05, Final residual = 8.640040003e-08, No Iterations 3
+time step continuity errors : sum local = 2.602610365e-06, global = 1.145095233e-08, cumulative = 0.001562071644
+ExecutionTime = 4.28 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140510621
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.3333337e-08
+
+Time = 107
+
+smoothSolver:  Solving for Ux, Initial residual = 1.88306375e-06, Final residual = 1.109631615e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 8.295518215e-07, Final residual = 4.246041322e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.237363562e-06, Final residual = 1.75533585e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.016547251e-05, Final residual = 5.006366441e-08, No Iterations 3
+time step continuity errors : sum local = 1.508055311e-06, global = -7.319456022e-09, cumulative = 0.001562064324
+ExecutionTime = 4.31 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140516984
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333094e-08
+
+Time = 108
+
+smoothSolver:  Solving for Ux, Initial residual = 1.742395709e-06, Final residual = 1.061102063e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.609680504e-07, Final residual = 3.859040878e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.924099411e-06, Final residual = 1.564372453e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 9.17421012e-06, Final residual = 7.556787458e-08, No Iterations 2
+time step continuity errors : sum local = 2.276316865e-06, global = 8.110025301e-08, cumulative = 0.001562145425
+ExecutionTime = 4.35 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140516953
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333595e-08
+
+Time = 109
+
+smoothSolver:  Solving for Ux, Initial residual = 1.587679258e-06, Final residual = 1.003202625e-07, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.918058127e-07, Final residual = 3.420193258e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.629641578e-06, Final residual = 1.383743556e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 8.215351495e-06, Final residual = 4.789714429e-08, No Iterations 3
+time step continuity errors : sum local = 1.442797066e-06, global = 8.79770027e-08, cumulative = 0.001562233402
+ExecutionTime = 4.38 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140509547
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333336172e-08
+
+Time = 110
+
+smoothSolver:  Solving for Ux, Initial residual = 1.430322937e-06, Final residual = 8.986428484e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.292504561e-07, Final residual = 3.054107193e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.357952852e-06, Final residual = 1.214590459e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 7.325790898e-06, Final residual = 3.49714731e-08, No Iterations 3
+time step continuity errors : sum local = 1.053438667e-06, global = 1.71678263e-08, cumulative = 0.001562250569
+ExecutionTime = 4.42 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140502227
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333885e-08
+
+Time = 111
+
+smoothSolver:  Solving for Ux, Initial residual = 1.246969904e-06, Final residual = 7.604600532e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.79570861e-07, Final residual = 2.833842986e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.10306071e-06, Final residual = 1.062179108e-07, No Iterations 1
+GAMG:  Solving for p, Initial residual = 6.456792187e-06, Final residual = 6.123006661e-08, No Iterations 2
+time step continuity errors : sum local = 1.844419295e-06, global = 2.138409472e-08, cumulative = 0.001562271953
+ExecutionTime = 4.45 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140501949
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333334021e-08
+
+Time = 112
+
+smoothSolver:  Solving for Ux, Initial residual = 1.058861473e-06, Final residual = 6.098845823e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.27526355e-07, Final residual = 2.609366764e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.866724661e-06, Final residual = 9.257269285e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 5.612602996e-06, Final residual = 3.257288648e-08, No Iterations 3
+time step continuity errors : sum local = 9.811855959e-07, global = -3.885256703e-08, cumulative = 0.001562233101
+ExecutionTime = 4.49 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140504841
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332075e-08
+
+Time = 113
+
+smoothSolver:  Solving for Ux, Initial residual = 9.245465122e-07, Final residual = 5.188575889e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.795057329e-07, Final residual = 2.351041955e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.650103322e-06, Final residual = 8.038389221e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.873597163e-06, Final residual = 2.960813567e-08, No Iterations 3
+time step continuity errors : sum local = 8.918793121e-07, global = -6.28200059e-08, cumulative = 0.001562170281
+ExecutionTime = 4.52 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140509243
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333331301e-08
+
+Time = 114
+
+smoothSolver:  Solving for Ux, Initial residual = 8.349963169e-07, Final residual = 4.850899683e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.38289504e-07, Final residual = 2.142389135e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.453269973e-06, Final residual = 6.961714273e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.31886098e-06, Final residual = 2.530123738e-08, No Iterations 3
+time step continuity errors : sum local = 7.621438292e-07, global = -3.210165222e-08, cumulative = 0.001562138179
+ExecutionTime = 4.56 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314051246
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332293e-08
+
+Time = 115
+
+smoothSolver:  Solving for Ux, Initial residual = 7.63043621e-07, Final residual = 4.530798706e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.000362656e-07, Final residual = 1.960716267e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.279745504e-06, Final residual = 6.059195691e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.901644739e-06, Final residual = 2.140251683e-08, No Iterations 3
+time step continuity errors : sum local = 6.447036505e-07, global = -1.558835669e-08, cumulative = 0.001562122591
+ExecutionTime = 4.59 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140513553
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332826e-08
+
+Time = 116
+
+smoothSolver:  Solving for Ux, Initial residual = 6.927419088e-07, Final residual = 4.160566704e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.664794684e-07, Final residual = 1.79649419e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.138989298e-06, Final residual = 5.372158015e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.539996068e-06, Final residual = 3.529976387e-08, No Iterations 2
+time step continuity errors : sum local = 1.063327585e-06, global = -2.193645577e-08, cumulative = 0.001562100654
+ExecutionTime = 4.63 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140513699
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332621e-08
+
+Time = 117
+
+smoothSolver:  Solving for Ux, Initial residual = 6.13266564e-07, Final residual = 3.613820546e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.358971117e-07, Final residual = 1.659815208e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.015005576e-06, Final residual = 4.809601302e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.183309288e-06, Final residual = 2.993465573e-08, No Iterations 2
+time step continuity errors : sum local = 9.017152828e-07, global = -9.774227423e-09, cumulative = 0.00156209088
+ExecutionTime = 4.65 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314051375
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333014e-08
+
+Time = 118
+
+smoothSolver:  Solving for Ux, Initial residual = 5.420574529e-07, Final residual = 3.200115848e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.08193104e-07, Final residual = 1.550534758e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 9.103902445e-07, Final residual = 4.38957788e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.846327679e-06, Final residual = 1.67150896e-08, No Iterations 3
+time step continuity errors : sum local = 5.03504942e-07, global = 2.11621355e-08, cumulative = 0.001562112042
+ExecutionTime = 4.69 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140509981
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333334014e-08
+
+Time = 119
+
+smoothSolver:  Solving for Ux, Initial residual = 4.835861564e-07, Final residual = 2.899668453e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.861975912e-07, Final residual = 1.452335702e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 8.288826274e-07, Final residual = 4.098121612e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.547701503e-06, Final residual = 2.431820397e-08, No Iterations 2
+time step continuity errors : sum local = 7.32531136e-07, global = 2.166751661e-08, cumulative = 0.00156213371
+ExecutionTime = 4.72 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140509941
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333403e-08
+
+Time = 120
+
+smoothSolver:  Solving for Ux, Initial residual = 4.245930998e-07, Final residual = 2.528589049e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.603697427e-07, Final residual = 1.341534991e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.703169012e-07, Final residual = 3.999762168e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.299956216e-06, Final residual = 1.36281815e-08, No Iterations 3
+time step continuity errors : sum local = 4.10518158e-07, global = 2.319022319e-08, cumulative = 0.0015621569
+ExecutionTime = 4.75 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508222
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333334079e-08
+
+Time = 121
+
+smoothSolver:  Solving for Ux, Initial residual = 3.791881647e-07, Final residual = 2.241563647e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.357470858e-07, Final residual = 1.237167571e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.183359773e-07, Final residual = 3.966773807e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.119494428e-06, Final residual = 1.87380512e-08, No Iterations 2
+time step continuity errors : sum local = 5.644409555e-07, global = 2.90610543e-08, cumulative = 0.001562185961
+ExecutionTime = 4.78 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508122
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333334269e-08
+
+Time = 122
+
+smoothSolver:  Solving for Ux, Initial residual = 3.404240909e-07, Final residual = 2.020231606e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.12697342e-07, Final residual = 1.143286303e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.750714091e-07, Final residual = 3.917274895e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.949899671e-06, Final residual = 1.792988949e-08, No Iterations 2
+time step continuity errors : sum local = 5.4009669e-07, global = 3.335908542e-08, cumulative = 0.00156221932
+ExecutionTime = 4.82 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508065
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333334407e-08
+
+Time = 123
+
+smoothSolver:  Solving for Ux, Initial residual = 3.141766334e-07, Final residual = 1.925349398e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.92098585e-07, Final residual = 1.04021916e-08, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.269302391e-07, Final residual = 3.763156596e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.805841414e-06, Final residual = 9.175684664e-09, No Iterations 3
+time step continuity errors : sum local = 2.763963381e-07, global = 4.736385047e-09, cumulative = 0.001562224057
+ExecutionTime = 4.85 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508285
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333483e-08
+
+Time = 124
+
+smoothSolver:  Solving for Ux, Initial residual = 2.980500259e-07, Final residual = 1.95213928e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.74334216e-07, Final residual = 9.3715874e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.750745472e-07, Final residual = 3.534446747e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.682761074e-06, Final residual = 6.084716394e-09, No Iterations 3
+time step continuity errors : sum local = 1.832879963e-07, global = 6.070559648e-09, cumulative = 0.001562230127
+ExecutionTime = 4.88 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508419
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333526e-08
+
+Time = 125
+
+smoothSolver:  Solving for Ux, Initial residual = 2.794717525e-07, Final residual = 1.886992217e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.576282574e-07, Final residual = 8.367567467e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.20270522e-07, Final residual = 3.257117229e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.569440839e-06, Final residual = 5.246624326e-09, No Iterations 3
+time step continuity errors : sum local = 1.580423348e-07, global = -5.979052032e-10, cumulative = 0.001562229529
+ExecutionTime = 4.91 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508556
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333311e-08
+
+Time = 126
+
+smoothSolver:  Solving for Ux, Initial residual = 2.562524522e-07, Final residual = 1.718894876e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.419347785e-07, Final residual = 7.511428767e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.71392027e-07, Final residual = 3.011098163e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.454085084e-06, Final residual = 1.194305201e-08, No Iterations 2
+time step continuity errors : sum local = 3.597565723e-07, global = -1.819146275e-08, cumulative = 0.001562211338
+ExecutionTime = 4.95 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508565
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332742e-08
+
+Time = 127
+
+smoothSolver:  Solving for Ux, Initial residual = 2.314866663e-07, Final residual = 1.492093981e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.280510049e-07, Final residual = 6.820435171e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.302090639e-07, Final residual = 2.789814442e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.32692557e-06, Final residual = 1.077605969e-08, No Iterations 2
+time step continuity errors : sum local = 3.2460361e-07, global = -1.775963068e-08, cumulative = 0.001562193578
+ExecutionTime = 4.97 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508602
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333332756e-08
+
+Time = 128
+
+smoothSolver:  Solving for Ux, Initial residual = 2.070482545e-07, Final residual = 1.290126359e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.158954382e-07, Final residual = 6.210532178e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.964582927e-07, Final residual = 2.593258369e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.198342732e-06, Final residual = 1.080856939e-08, No Iterations 2
+time step continuity errors : sum local = 3.255828297e-07, global = -1.423440856e-08, cumulative = 0.001562179344
+ExecutionTime = 5.01 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140508602
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333287e-08
+
+Time = 129
+
+smoothSolver:  Solving for Ux, Initial residual = 1.862229993e-07, Final residual = 1.172754654e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.054054562e-07, Final residual = 5.611368317e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.677894326e-07, Final residual = 2.415733059e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.077654739e-06, Final residual = 5.472521353e-09, No Iterations 3
+time step continuity errors : sum local = 1.648468771e-07, global = -3.008187954e-11, cumulative = 0.001562179314
+ExecutionTime = 5.04 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140507587
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333329e-08
+
+Time = 130
+
+smoothSolver:  Solving for Ux, Initial residual = 1.713956768e-07, Final residual = 1.109623206e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 9.573320482e-08, Final residual = 5.009317282e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.417769244e-07, Final residual = 2.240388528e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 9.621045011e-07, Final residual = 5.61284809e-09, No Iterations 3
+time step continuity errors : sum local = 1.6907385e-07, global = 6.622858247e-09, cumulative = 0.001562185936
+ExecutionTime = 5.07 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140506565
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333544e-08
+
+Time = 131
+
+smoothSolver:  Solving for Ux, Initial residual = 1.575961575e-07, Final residual = 1.031629866e-08, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 8.725124549e-08, Final residual = 4.506437344e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 3.188583364e-07, Final residual = 2.073392627e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 8.541971345e-07, Final residual = 5.97415864e-09, No Iterations 3
+time step continuity errors : sum local = 1.799573996e-07, global = 1.362051573e-08, cumulative = 0.001562199557
+ExecutionTime = 5.1 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505742
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333377e-08
+
+Time = 132
+
+smoothSolver:  Solving for Ux, Initial residual = 1.432704541e-07, Final residual = 9.357932622e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.978736534e-08, Final residual = 4.122158722e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.9739758e-07, Final residual = 1.906905188e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 7.620656713e-07, Final residual = 3.993142043e-09, No Iterations 3
+time step continuity errors : sum local = 1.202839417e-07, global = 2.689486262e-09, cumulative = 0.001562202246
+ExecutionTime = 5.14 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505431
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333417e-08
+
+Time = 133
+
+smoothSolver:  Solving for Ux, Initial residual = 1.30361177e-07, Final residual = 8.567447324e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 7.341234981e-08, Final residual = 3.787336279e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.758938891e-07, Final residual = 1.732005919e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 6.785548083e-07, Final residual = 5.886769054e-09, No Iterations 2
+time step continuity errors : sum local = 1.773250063e-07, global = 9.742999957e-09, cumulative = 0.001562211989
+ExecutionTime = 5.17 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505444
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333645e-08
+
+Time = 134
+
+smoothSolver:  Solving for Ux, Initial residual = 1.204065597e-07, Final residual = 8.06252552e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.727886356e-08, Final residual = 3.45780045e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.536216663e-07, Final residual = 1.543147262e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 5.979949905e-07, Final residual = 2.879966091e-09, No Iterations 3
+time step continuity errors : sum local = 8.675215808e-08, global = -4.565682693e-09, cumulative = 0.001562207424
+ExecutionTime = 5.2 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140506017
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333183e-08
+
+Time = 135
+
+smoothSolver:  Solving for Ux, Initial residual = 1.111964431e-07, Final residual = 7.492061103e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 6.172257217e-08, Final residual = 3.181584723e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.3120155e-07, Final residual = 1.348061727e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 5.263891962e-07, Final residual = 5.112347763e-09, No Iterations 2
+time step continuity errors : sum local = 1.539973518e-07, global = -2.815680317e-09, cumulative = 0.001562204608
+ExecutionTime = 5.23 s  ClockTime = 5 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140506014
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333239e-08
+
+Time = 136
+
+smoothSolver:  Solving for Ux, Initial residual = 9.921922864e-08, Final residual = 6.608271192e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.702834376e-08, Final residual = 2.983747933e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 2.098175269e-07, Final residual = 1.168606682e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.627476167e-07, Final residual = 1.7376673e-09, No Iterations 3
+time step continuity errors : sum local = 5.234309352e-08, global = -3.266866698e-09, cumulative = 0.001562201341
+ExecutionTime = 5.27 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140506056
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333224e-08
+
+Time = 137
+
+smoothSolver:  Solving for Ux, Initial residual = 8.738621072e-08, Final residual = 5.737635745e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 5.293741863e-08, Final residual = 2.839590028e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.92354557e-07, Final residual = 1.024985124e-08, No Iterations 1
+GAMG:  Solving for p, Initial residual = 4.114046085e-07, Final residual = 4.003903385e-09, No Iterations 2
+time step continuity errors : sum local = 1.206081234e-07, global = -6.731158619e-10, cumulative = 0.001562200668
+ExecutionTime = 5.3 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505994
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333308e-08
+
+Time = 138
+
+smoothSolver:  Solving for Ux, Initial residual = 7.512249881e-08, Final residual = 4.799805084e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.897938095e-08, Final residual = 2.703334844e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.78549807e-07, Final residual = 9.312078889e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.659024772e-07, Final residual = 1.348010472e-09, No Iterations 3
+time step continuity errors : sum local = 4.06056038e-08, global = -1.914667555e-10, cumulative = 0.001562200477
+ExecutionTime = 5.33 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505686
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333324e-08
+
+Time = 139
+
+smoothSolver:  Solving for Ux, Initial residual = 6.509793161e-08, Final residual = 4.151198932e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.521753212e-08, Final residual = 2.559369244e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.663644661e-07, Final residual = 8.585424394e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 3.296881793e-07, Final residual = 1.816378672e-09, No Iterations 3
+time step continuity errors : sum local = 5.471412042e-08, global = 2.153787724e-09, cumulative = 0.00156220263
+ExecutionTime = 5.36 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505331
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.3333334e-08
+
+Time = 140
+
+smoothSolver:  Solving for Ux, Initial residual = 5.814631389e-08, Final residual = 3.782050255e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 4.184974056e-08, Final residual = 2.408993329e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.556653573e-07, Final residual = 7.982414153e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.989850783e-07, Final residual = 1.464521769e-09, No Iterations 3
+time step continuity errors : sum local = 4.411524951e-08, global = 1.128597963e-09, cumulative = 0.001562203759
+ExecutionTime = 5.4 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505073
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333366e-08
+
+Time = 141
+
+smoothSolver:  Solving for Ux, Initial residual = 5.304100564e-08, Final residual = 3.541410558e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.884230521e-08, Final residual = 2.254387489e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.463486343e-07, Final residual = 7.517249816e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.753512139e-07, Final residual = 2.666179595e-09, No Iterations 2
+time step continuity errors : sum local = 8.031234004e-08, global = 1.536495633e-09, cumulative = 0.001562205296
+ExecutionTime = 5.42 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505073
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333338e-08
+
+Time = 142
+
+smoothSolver:  Solving for Ux, Initial residual = 4.780813939e-08, Final residual = 3.180360824e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.585971138e-08, Final residual = 2.102102792e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.378625626e-07, Final residual = 7.108792823e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.555676585e-07, Final residual = 2.208250329e-09, No Iterations 2
+time step continuity errors : sum local = 6.651834896e-08, global = 1.816597363e-11, cumulative = 0.001562205314
+ExecutionTime = 5.45 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505087
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333331e-08
+
+Time = 143
+
+smoothSolver:  Solving for Ux, Initial residual = 4.325861144e-08, Final residual = 2.874245444e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.3042166e-08, Final residual = 1.971790895e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.303709994e-07, Final residual = 6.825953187e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.396871441e-07, Final residual = 1.995244603e-09, No Iterations 2
+time step continuity errors : sum local = 6.010205655e-08, global = -1.297285346e-09, cumulative = 0.001562204016
+ExecutionTime = 5.49 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505119
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333288e-08
+
+Time = 144
+
+smoothSolver:  Solving for Ux, Initial residual = 3.938927695e-08, Final residual = 2.607968191e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.04289793e-08, Final residual = 1.848789553e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.236280819e-07, Final residual = 6.616240884e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.265517637e-07, Final residual = 2.156075319e-09, No Iterations 2
+time step continuity errors : sum local = 6.494666401e-08, global = -1.765187698e-09, cumulative = 0.001562202251
+ExecutionTime = 5.51 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505193
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333273e-08
+
+Time = 145
+
+smoothSolver:  Solving for Ux, Initial residual = 3.61680257e-08, Final residual = 2.415659051e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.793819419e-08, Final residual = 1.723724879e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.174470286e-07, Final residual = 6.464673415e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.156229422e-07, Final residual = 1.500707955e-09, No Iterations 2
+time step continuity errors : sum local = 4.520530895e-08, global = -6.024202978e-10, cumulative = 0.001562201649
+ExecutionTime = 5.54 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505218
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333311e-08
+
+Time = 146
+
+smoothSolver:  Solving for Ux, Initial residual = 3.371116758e-08, Final residual = 2.299597349e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.554867871e-08, Final residual = 1.598980462e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.117730805e-07, Final residual = 6.343915376e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 2.05010034e-07, Final residual = 1.438636684e-09, No Iterations 2
+time step continuity errors : sum local = 4.333551189e-08, global = -2.471092215e-10, cumulative = 0.001562201402
+ExecutionTime = 5.58 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505221
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333322e-08
+
+Time = 147
+
+smoothSolver:  Solving for Ux, Initial residual = 3.169630947e-08, Final residual = 2.209062287e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.345018677e-08, Final residual = 1.485842167e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.063115168e-07, Final residual = 6.20808883e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.949889553e-07, Final residual = 1.27066477e-09, No Iterations 2
+time step continuity errors : sum local = 3.827576869e-08, global = -3.860242174e-10, cumulative = 0.001562201016
+ExecutionTime = 5.6 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505218
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333318e-08
+
+Time = 148
+
+smoothSolver:  Solving for Ux, Initial residual = 2.992587312e-08, Final residual = 2.12796045e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.166412613e-08, Final residual = 1.385371093e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1.01093658e-07, Final residual = 6.046378601e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.859822887e-07, Final residual = 1.329050585e-09, No Iterations 2
+time step continuity errors : sum local = 4.003455494e-08, global = -1.047797811e-09, cumulative = 0.001562199968
+ExecutionTime = 5.64 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505216
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333296e-08
+
+Time = 149
+
+smoothSolver:  Solving for Ux, Initial residual = 2.837989401e-08, Final residual = 2.058702715e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 2.005566843e-08, Final residual = 1.291696994e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 9.612161115e-08, Final residual = 5.858669727e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.779089105e-07, Final residual = 1.416122107e-09, No Iterations 2
+time step continuity errors : sum local = 4.265732367e-08, global = -1.032914612e-09, cumulative = 0.001562198935
+ExecutionTime = 5.67 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505233
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333297e-08
+
+Time = 150
+
+smoothSolver:  Solving for Ux, Initial residual = 2.711108095e-08, Final residual = 1.995307816e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.85354948e-08, Final residual = 1.202897056e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 9.12716318e-08, Final residual = 5.640493266e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.712370712e-07, Final residual = 9.475893528e-10, No Iterations 2
+time step continuity errors : sum local = 2.854387563e-08, global = -9.459970207e-10, cumulative = 0.001562197989
+ExecutionTime = 5.7 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505248
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333299e-08
+
+Time = 151
+
+smoothSolver:  Solving for Ux, Initial residual = 2.586990611e-08, Final residual = 1.922337766e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.70493291e-08, Final residual = 1.113054414e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 8.62800209e-08, Final residual = 5.403850156e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.646426743e-07, Final residual = 1.102520517e-09, No Iterations 2
+time step continuity errors : sum local = 3.321085716e-08, global = -9.476613611e-10, cumulative = 0.001562197041
+ExecutionTime = 5.73 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.314050525
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333299e-08
+
+Time = 152
+
+smoothSolver:  Solving for Ux, Initial residual = 2.468107779e-08, Final residual = 1.841420686e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.571131349e-08, Final residual = 1.02889469e-09, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 8.150972983e-08, Final residual = 5.15826569e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.579155148e-07, Final residual = 1.009513722e-09, No Iterations 2
+time step continuity errors : sum local = 3.040916952e-08, global = -2.814180318e-10, cumulative = 0.00156219676
+ExecutionTime = 5.76 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505244
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333321e-08
+
+Time = 153
+
+smoothSolver:  Solving for Ux, Initial residual = 2.352014105e-08, Final residual = 1.752066893e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.45406658e-08, Final residual = 9.518137795e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.700511177e-08, Final residual = 4.907042444e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.511148969e-07, Final residual = 1.050090216e-09, No Iterations 2
+time step continuity errors : sum local = 3.163150197e-08, global = -3.661322385e-11, cumulative = 0.001562196723
+ExecutionTime = 5.79 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505223
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333329e-08
+
+Time = 154
+
+smoothSolver:  Solving for Ux, Initial residual = 2.226905641e-08, Final residual = 1.650559e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.354680281e-08, Final residual = 8.816053753e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 7.256088597e-08, Final residual = 4.649406203e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.439569053e-07, Final residual = 9.559686163e-10, No Iterations 2
+time step continuity errors : sum local = 2.879626577e-08, global = -1.526860606e-10, cumulative = 0.001562196571
+ExecutionTime = 5.82 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505188
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333325e-08
+
+Time = 155
+
+smoothSolver:  Solving for Ux, Initial residual = 2.094774955e-08, Final residual = 1.542836033e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.264754454e-08, Final residual = 8.197289438e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.81484922e-08, Final residual = 4.388618619e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.365153759e-07, Final residual = 6.40028273e-10, No Iterations 2
+time step continuity errors : sum local = 1.927938078e-08, global = 4.114976926e-10, cumulative = 0.001562196982
+ExecutionTime = 5.85 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505183
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333343e-08
+
+Time = 156
+
+smoothSolver:  Solving for Ux, Initial residual = 1.954802683e-08, Final residual = 1.430261736e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.170221067e-08, Final residual = 7.581348765e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 6.374809577e-08, Final residual = 4.12309045e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.286752706e-07, Final residual = 5.974051343e-10, No Iterations 2
+time step continuity errors : sum local = 1.799542581e-08, global = 2.014391493e-10, cumulative = 0.001562197184
+ExecutionTime = 5.89 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505188
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333337e-08
+
+Time = 157
+
+smoothSolver:  Solving for Ux, Initial residual = 1.821202839e-08, Final residual = 1.324915335e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.082500567e-08, Final residual = 6.99665008e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.951867155e-08, Final residual = 3.860432538e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.207421365e-07, Final residual = 6.940315551e-10, No Iterations 2
+time step continuity errors : sum local = 2.090606851e-08, global = -5.044341881e-10, cumulative = 0.001562196679
+ExecutionTime = 5.92 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505217
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333314e-08
+
+Time = 158
+
+smoothSolver:  Solving for Ux, Initial residual = 1.695373343e-08, Final residual = 1.227043628e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1.004235774e-08, Final residual = 6.430943322e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.550266473e-08, Final residual = 3.601659367e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.12931135e-07, Final residual = 8.427366656e-10, No Iterations 2
+time step continuity errors : sum local = 2.538544766e-08, global = -5.671591534e-10, cumulative = 0.001562196112
+ExecutionTime = 5.94 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505279
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333312e-08
+
+Time = 159
+
+smoothSolver:  Solving for Ux, Initial residual = 1.577694795e-08, Final residual = 1.135959828e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 9.383830365e-09, Final residual = 5.92424103e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 5.169540543e-08, Final residual = 3.3499584e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1.052385472e-07, Final residual = 5.504147594e-10, No Iterations 2
+time step continuity errors : sum local = 1.657993864e-08, global = -2.972463821e-10, cumulative = 0.001562195815
+ExecutionTime = 5.98 s  ClockTime = 6 s
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505313
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.33333332e-08
+
+Time = 160
+
+smoothSolver:  Solving for Ux, Initial residual = 1.466709493e-08, Final residual = 1.050139858e-09, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 8.706154504e-09, Final residual = 5.449545889e-10, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.805500645e-08, Final residual = 3.107082018e-09, No Iterations 1
+GAMG:  Solving for p, Initial residual = 9.763541775e-08, Final residual = 4.81019718e-10, No Iterations 2
+time step continuity errors : sum local = 1.44895906e-08, global = -4.769560037e-10, cumulative = 0.001562195338
+ExecutionTime = 6.01 s  ClockTime = 6 s
+
+
+SIMPLE solution converged in 160 iterations
+
+surfaceFieldValue inletPressure write:
+    areaAverage(inlet) of p = 0.3140505314
+
+surfaceFieldValue inletFlow write:
+    sum(inlet) of phi = -8.33333333e-08
+
+surfaceFieldValue outletPressure write:
+    areaAverage(outlet) of p = 0
+
+surfaceFieldValue outletFlow write:
+    sum(outlet) of phi = 8.333333315e-08
+
+End
+
