@@ -7,3 +7,13 @@ __pycache__/
 # Generated mesh and SALOME study files
 *.unv
 *.hdf
+
+# Local geometry preparation and visualization helpers
+/geometry/mesh_flowfield_hex.py
+/geometry/mesh_serpentine.py
+/geometry/mesh_serpentine_hex.py
+/geometry/serpentine_07mm.py
+/postprocessing/export_flowfield_contours.py
+/postprocessing/streamlines.py
+/python/contour_comparison.py
+/local-tools/

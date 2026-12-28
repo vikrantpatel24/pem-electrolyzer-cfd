@@ -151,10 +151,10 @@ The experimental results for PTL S show a substantial voltage increase at 6.2 mm
 
 ## 7. Repository structure
 
-    geometry/        SALOME geometry and structured mesh generation
+    geometry/        Local SALOME geometry and mesh preparation (excluded from Git)
     openfoam/        Solver setup and analytical verification cases
     python/          Physical models, data processing and optimization
-    postprocessing/  ParaView scripts
+    postprocessing/  Saved ParaView state
     validation/      Experimental reference data
     results/         Numerical results, convergence and verification logs
     figures/         CFD contours and quantitative comparisons
@@ -177,7 +177,7 @@ pip install -r requirements.txt
 
 The thermodynamic and electrochemical calculations can be reproduced using the scripts in the `python` directory.
 
-The structured meshes are generated using `geometry/mesh_serpentine_hex.py` and `geometry/mesh_flowfield_hex.py`. Select the required design and refinement level before running the scripts in SALOME.
+The structured meshes were generated using the SALOME Python interface. The mesh-generation tools and generated meshes are retained locally. The geometry dimensions, mesh counts and refinement results are documented above; exact regeneration requires the original local mesh tools or meshes.
 
 The exported UNV meshes are imported using `ideasUnvToFoam` and converted from millimetres to metres. The OpenFOAM cases must be stored in a directory without spaces.
 
@@ -185,9 +185,9 @@ The scripts `openfoam/setup_single_phase.sh` and `openfoam/run_flowfield.sh` con
 
 The straight-duct verification cases contain the blockMesh dictionaries and solver settings.
 
-Local Windows and WSL paths in the mesh-generation and post-processing scripts must be adjusted for other installations.
+ParaView was used for field visualization, including scripted contour exports. The export helpers are retained locally; the saved ParaView state and figures are included.
 
-Large generated meshes and SALOME study files are excluded from Git. The repository retains the generation scripts, solver dictionaries, convergence logs and processed numerical results.
+Large generated meshes, SALOME study files and local preparation/export helpers are excluded from Git. The repository retains solver setup, the straight-duct verification cases, physical calculation code, convergence records and processed results. A complete serpentine CFD rerun requires the local mesh files or tools; the public repository is not a self-contained reproduction package.
 
 ## 9. Model limitations
 
