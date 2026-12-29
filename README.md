@@ -1,4 +1,4 @@
-﻿# PEM Water Electrolyzer – CFD and Flow-Field Optimization
+# PEM Water Electrolyzer - CFD and Flow-Field Comparison
 
 **Vikrant Patel | M.Sc. Sustainable Energy and Process Engineering | TU Berlin**
 
@@ -125,7 +125,9 @@ Higher local shear stresses occur near several channel bends. The 3.3 mm geometr
 
 ![Hydraulic comparison](figures/flowfield_comparison.png)
 
-The 6.2 mm design reduces the total pressure drop by 62.70% relative to the reference geometry. However, the pressure drop per unit channel length does not show the same reduction, indicating that the shorter total flow path is an important factor.
+The 6.2 mm design reduces the total pressure drop by 62.70% relative to the reference geometry, but the path length also falls from 323 to 108 mm. The pressure drop per metre increases from 1.15 to 1.28 kPa/m (approximately 11.6%).
+
+At 5 mL/min, ideal hydraulic power drops from 30.97 to 11.55 µW. For context, the measured reference F1 cell voltage of 1.924 V at 6 A/cm² and 5 cm² corresponds to 57.72 W electrical input. The water-side hydraulic saving is negligible relative to that electrical input. This is a single-cell scale comparison and excludes pump efficiency, manifolds, auxiliary loads and gas-liquid flow.
 
 ## 6. Hydraulic and electrochemical design comparison
 
@@ -147,7 +149,7 @@ For F1, the 6.2 mm land width provides the lowest hydraulic resistance with litt
 
 For F2 and S, the selected configurations represent compromises between hydraulic and electrical performance. They are not unique mathematical optima.
 
-The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption.
+The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption. These are nominal Pareto candidates rather than a system-energy optimum. At 6 A/cm², oxygen removal and multiphase transport through the PTL require assessment before a final geometry recommendation.
 
 ## 7. Repository structure
 
