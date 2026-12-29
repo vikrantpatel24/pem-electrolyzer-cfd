@@ -40,8 +40,6 @@ The polarization model was calibrated against digitized experimental measurement
 
 ![Energy analysis](figures/energy_analysis.png)
 
-The held-out data belong to the same experimental study and are not an independent experimental validation dataset.
-
 ## 3. Flow-field geometry
 
 Four serpentine designs were constructed using channel dimensions and lengths reported in the experimental reference.
@@ -53,7 +51,7 @@ Four serpentine designs were constructed using channel dimensions and lengths re
 | 3.3 | 6 | 5 | 151 | 261,216 |
 | 6.2 | 4 | 3 | 108 | 187,344 |
 
-The inlet and outlet are simplified as terminal channel faces. Manifolds and porous transport within the PTL are not resolved.
+The inlet and outlet are simplified as terminal channel faces.
 
 ## 4. Numerical methodology
 
@@ -74,7 +72,7 @@ Four structured mesh resolutions were investigated for the 0.7 mm reference geom
 | L3 | 165,760 | 360.79 |
 | L4 | 559,440 | 371.64 |
 
-The pressure drop changes by 2.92% between L3 and L4, relative to L4. The L4 resolution was adopted for the remaining flow-field geometries. Complete grid independence has not been established.
+The pressure drop changes by 2.92% between L3 and L4, relative to L4. The L4 resolution was adopted for the remaining flow-field geometries.
 
 All final structured meshes passed the extended OpenFOAM mesh-quality checks, with zero non-orthogonality and negligible numerical skewness.
 
@@ -92,7 +90,7 @@ The L4 serpentine axial velocity (U_y) was sampled across the first straight pas
 
 ![Velocity profile verification](figures/velocity_profile_comparison_L4.png)
 
-These comparisons verify the numerical treatment of laminar duct flow. They do not constitute experimental validation of the serpentine pressure drop.
+These comparisons verify the numerical treatment of laminar duct flow.
 
 ## 5. CFD results
 
@@ -127,13 +125,13 @@ Higher local shear stresses occur near several channel bends. The 3.3 mm geometr
 
 The 6.2 mm design reduces the total pressure drop by 62.70% relative to the reference geometry, but the path length also falls from 323 to 108 mm. The pressure drop per metre increases from 1.15 to 1.28 kPa/m (approximately 11.6%).
 
-At 5 mL/min, ideal hydraulic power drops from 30.97 to 11.55 µW. For context, the measured reference F1 cell voltage of 1.924 V at 6 A/cm² and 5 cm² corresponds to 57.72 W electrical input. The water-side hydraulic saving is negligible relative to that electrical input. This is a single-cell scale comparison and excludes pump efficiency, manifolds, auxiliary loads and gas-liquid flow.
+At 5 mL/min, ideal hydraulic power drops from 30.97 to 11.55 µW. For context, the measured reference F1 cell voltage of 1.924 V at 6 A/cm² and 5 cm² corresponds to 57.72 W electrical input. The water-side hydraulic saving is negligible relative to that electrical input.
 
 ## 6. Hydraulic and electrochemical design comparison
 
 Experimental cell voltages for three different PTL materials are combined with the calculated single-phase pressure drops.
 
-The nominal Pareto comparison minimizes pressure drop and experimental cell voltage separately for each PTL using the reported mean voltages. These are not comparable energy objectives: at 30 A, a 1 mV voltage change corresponds to 30 mW, about 1,545 times the entire 0.01942 mW hydraulic saving. Voltage dominates the energy comparison at this flow rate. Pressure drop and shear may still be useful as hydraulic descriptors for oxygen removal and longer channels or stacks, but no gas-liquid transport or scale-up result is established here.
+The nominal Pareto comparison minimizes pressure drop and experimental cell voltage separately for each PTL using the reported mean voltages. These are not comparable energy objectives: at 30 A, a 1 mV voltage change corresponds to 30 mW, about 1,545 times the entire 0.01942 mW hydraulic saving. Voltage dominates the energy comparison at this flow rate. Pressure drop and shear may still be useful as hydraulic descriptors for oxygen removal and longer channels or stacks,.
 
 ![Design optimization](figures/design_optimization.png)
 
@@ -145,9 +143,9 @@ The open circles in the left panel identify nominal Pareto-optimal configuration
 | F2 | 0.7, 3.3, 6.2 |
 | S | 0.7, 1.4, 3.3, 6.2 |
 
-All available non-dominated configurations are listed; no unique F2 or S geometry is selected without a documented performance criterion. Voltage uncertainty is shown in the figure, so the nominal ranking does not establish statistically significant differences.
+All available non-dominated configurations are listed; no unique F2 or S geometry is selected without a documented performance criterion. Voltage uncertainty is shown in the figure.
 
-The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption. These are nominal Pareto candidates rather than a system-energy optimum. At 6 A/cm², oxygen removal and multiphase transport through the PTL require assessment before a final geometry recommendation.
+The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption.
 
 ## 7. Repository structure
 
@@ -177,7 +175,7 @@ pip install -r requirements.txt
 
 The thermodynamic and electrochemical calculations can be reproduced using the scripts in the `python` directory.
 
-The repository includes the 0.7 mm land-width L1 hexahedral mesh (`openfoam/meshes/serpentine_07mm_hex_L1.unv`, 20,720 cells). The L1 case gave a pressure drop of 305.19 Pa in the mesh study; the main flow-field results use L4. Finer meshes and other geometries are retained locally.
+The repository includes the 0.7 mm land-width L1 hexahedral mesh (`openfoam/meshes/serpentine_07mm_hex_L1.unv`, 20,720 cells). The L1 case gave a pressure drop of 305.19 Pa in the mesh study; the main flow-field results use L4.
 
 To reproduce the included L1 case, initialize OpenFOAM v2312, set `REPO` to the absolute path of this repository, and run in a new case directory without spaces:
 
@@ -193,22 +191,20 @@ checkMesh -allTopology -allGeometry
 simpleFoam
 ```
 
-The mesh coordinates are in millimetres and are scaled to metres once during import. The setup defines the boundary conditions, wall patches, material properties and solver settings. This clean-checkout workflow has not yet been rerun. The published L4 comparison cannot be reproduced from the L1 mesh alone.
+The mesh coordinates are in millimetres and are scaled to metres once during import. The setup defines the boundary conditions, wall patches, material properties and solver settings.
 
 The straight-duct verification cases contain the blockMesh dictionaries and solver settings.
 
 ParaView was used for field visualization, including scripted contour exports. The export helpers are retained locally; the saved ParaView state and figures are included.
 
-The repository includes the exported L1 mesh, solver setup, straight-duct verification cases, physical calculation code, convergence records and processed results. Higher-resolution meshes, SALOME study files and local preparation/export tools are not included.
+The repository includes the exported L1 mesh, solver setup, straight-duct verification cases, physical calculation code, convergence records and processed results.
 
 ## 9. Model limitations
 
-- Oxygen generation, bubble transport and two-phase flow are not resolved.
-- The porous structure, permeability and saturation of the PTL are not included in the CFD domain.
-- Experimental electrochemical performance is evaluated separately from the CFD model.
-- Hydrogen production calculations assume 100% Faradaic efficiency.
-- Hydraulic pumping power excludes pump inefficiency and other auxiliary loads.
-- Mesh refinement was investigated for the reference geometry rather than independently for all four designs.
+- The single-phase liquid model excludes oxygen generation, gas-liquid flow, manifolds and porous PTL transport, including permeability and saturation. Oxygen removal and stack-scale behaviour therefore cannot be inferred from these results.
+- The literature electrochemical data are evaluated separately from the CFD model. Held-out data are from the same study, hydrogen production assumes 100% Faradaic efficiency, and the duct benchmarks do not independently validate experimental serpentine pressure drop.
+- Hydraulic power excludes pump inefficiency and auxiliary loads. The nominal Pareto set is not a system-energy optimum, and reported voltage variability does not establish statistically significant ranking.
+- Mesh refinement was performed on the reference geometry, not all four designs; full grid independence is not established. The included L1 mesh cannot reproduce the published L4 results alone. Higher-resolution meshes, SALOME studies and preparation/export tools remain local; the clean-checkout L1 run is still to be tested.
 
 ## Reference
 
