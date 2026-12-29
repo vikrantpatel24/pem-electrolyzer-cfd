@@ -2,7 +2,7 @@
 
 **Vikrant Patel | M.Sc. Sustainable Energy and Process Engineering | TU Berlin**
 
-This project investigates the influence of serpentine flow-field geometry on the hydraulic and electrochemical performance of a proton exchange membrane water electrolyzer (PEMWE).
+Wider lands reduce total pressure drop mainly by shortening the serpentine channel. At 5 mL/min the hydraulic saving is only 19.42 µW (0.01942 mW), negligible compared with cell electrical input. PTL-dependent voltage and oxygen transport are more relevant to geometry selection.
 
 Python is used for thermodynamic, electrochemical and energy calculations. The flow channels are discretized using structured hexahedral meshes generated in SALOME and simulated in OpenFOAM. Experimental electrochemical measurements from Ernst et al. (2026) are used alongside the CFD results to assess different flow-field configurations.
 
@@ -88,7 +88,7 @@ An independent straight square-duct case was simulated and compared with the ana
 | Coarse CFD mesh | 40.862 | 2.57% |
 | Fine CFD mesh | 41.664 | 0.66% |
 
-The velocity profile in the serpentine channel was also compared with the analytical square-duct profile, giving a normalized RMSE of approximately 3.69%.
+The L4 serpentine axial velocity (U_y) was sampled across the first straight pass at y = 15 mm from the inlet plane, z = 0.5 mm (mid-depth), over x = −0.45 to +0.45 mm. Comparison with the fully developed square-duct profile gives a normalized RMSE of approximately 3.69%, relative to the analytical maximum velocity.
 
 ![Velocity profile verification](figures/velocity_profile_comparison_L4.png)
 
@@ -133,27 +133,25 @@ At 5 mL/min, ideal hydraulic power drops from 30.97 to 11.55 µW. For context, t
 
 Experimental cell voltages for three different PTL materials are combined with the calculated single-phase pressure drops.
 
-The two Pareto objectives are the minimization of pressure drop and experimental cell voltage. The analysis is performed separately for each PTL material using the reported mean voltage values.
+The nominal Pareto comparison minimizes pressure drop and experimental cell voltage separately for each PTL using the reported mean voltages. These are not comparable energy objectives: at 30 A, a 1 mV voltage change corresponds to 30 mW, about 1,545 times the entire 0.01942 mW hydraulic saving. Voltage dominates the energy comparison at this flow rate. Pressure drop and shear may still be useful as hydraulic descriptors for oxygen removal and longer channels or stacks, but no gas-liquid transport or scale-up result is established here.
 
 ![Design optimization](figures/design_optimization.png)
 
 The open circles in the left panel identify nominal Pareto-optimal configurations. Error bars represent the reported experimental standard deviations.
 
-| PTL | Selected candidate | Pressure drop (Pa) | Electrical SEC (kWh/kg H₂) |
-|---|---:|---:|---:|
-| F1 | 6.2 mm | 138.64 | 51.08 |
-| F2 | 3.3 mm | 195.46 | 51.08 |
-| S | 1.4 mm | 283.81 | 50.52 |
+| PTL | Nominal non-dominated land widths (mm) |
+|---|---|
+| F1 | 6.2 |
+| F2 | 0.7, 3.3, 6.2 |
+| S | 0.7, 1.4, 3.3, 6.2 |
 
-For F1, the 6.2 mm land width provides the lowest hydraulic resistance with little observed difference in experimental cell voltage compared with the 0.7 mm design.
-
-For F2 and S, the selected configurations represent compromises between hydraulic and electrical performance. They are not unique mathematical optima.
+All available non-dominated configurations are listed; no unique F2 or S geometry is selected without a documented performance criterion. Voltage uncertainty is shown in the figure, so the nominal ranking does not establish statistically significant differences.
 
 The experimental results for PTL S show a substantial voltage increase at 6.2 mm. Therefore, a geometry giving low hydraulic resistance does not necessarily give low electrical energy consumption. These are nominal Pareto candidates rather than a system-energy optimum. At 6 A/cm², oxygen removal and multiphase transport through the PTL require assessment before a final geometry recommendation.
 
 ## 7. Repository structure
 
-    geometry/        Local SALOME geometry and mesh preparation (excluded from Git)
+    openfoam/meshes/ Reference L1 UNV mesh
     openfoam/        Solver setup and analytical verification cases
     python/          Physical models, data processing and optimization
     postprocessing/  Saved ParaView state
@@ -179,17 +177,29 @@ pip install -r requirements.txt
 
 The thermodynamic and electrochemical calculations can be reproduced using the scripts in the `python` directory.
 
-The structured meshes were generated using the SALOME Python interface. The mesh-generation tools and generated meshes are retained locally. The geometry dimensions, mesh counts and refinement results are documented above; exact regeneration requires the original local mesh tools or meshes.
+The repository includes the 0.7 mm land-width L1 hexahedral mesh (`openfoam/meshes/serpentine_07mm_hex_L1.unv`, 20,720 cells). The L1 case gave a pressure drop of 305.19 Pa in the mesh study; the main flow-field results use L4. Finer meshes and other geometries are retained locally.
 
-The exported UNV meshes are imported using `ideasUnvToFoam` and converted from millimetres to metres. The OpenFOAM cases must be stored in a directory without spaces.
+To reproduce the included L1 case, initialize OpenFOAM v2312, set `REPO` to the absolute path of this repository, and run in a new case directory without spaces:
 
-The scripts `openfoam/setup_single_phase.sh` and `openfoam/run_flowfield.sh` contain the boundary conditions, discretization settings and simulation workflow. The baseline mesh must be imported and prepared before running the additional flow-field cases.
+```bash
+REPO="$HOME/pem-electrolyzer-cfd"
+mkdir "$HOME/OpenFOAM/pem_reference_L1"
+cd "$HOME/OpenFOAM/pem_reference_L1"
+cp "$REPO/openfoam/meshes/serpentine_07mm_hex_L1.unv" .
+ideasUnvToFoam serpentine_07mm_hex_L1.unv
+transformPoints -scale 0.001
+CASE_DIR="$PWD" bash "$REPO/openfoam/setup_single_phase.sh" L1
+checkMesh -allTopology -allGeometry
+simpleFoam
+```
+
+The mesh coordinates are in millimetres and are scaled to metres once during import. The setup defines the boundary conditions, wall patches, material properties and solver settings. This clean-checkout workflow has not yet been rerun. The published L4 comparison cannot be reproduced from the L1 mesh alone.
 
 The straight-duct verification cases contain the blockMesh dictionaries and solver settings.
 
 ParaView was used for field visualization, including scripted contour exports. The export helpers are retained locally; the saved ParaView state and figures are included.
 
-Large generated meshes, SALOME study files and local preparation/export helpers are excluded from Git. The repository retains solver setup, the straight-duct verification cases, physical calculation code, convergence records and processed results. A complete serpentine CFD rerun requires the local mesh files or tools; the public repository is not a self-contained reproduction package.
+The repository includes the exported L1 mesh, solver setup, straight-duct verification cases, physical calculation code, convergence records and processed results. Higher-resolution meshes, SALOME study files and local preparation/export tools are not included.
 
 ## 9. Model limitations
 

@@ -13,7 +13,7 @@ case "$LEVEL" in
     *) echo "Invalid mesh level"; exit 1 ;;
 esac
 
-cd "$CASE"
+cd "${CASE_DIR:-$CASE}"
 
 mkdir -p 0 constant system
 
@@ -309,6 +309,6 @@ done
 
 echo "}" >> system/controlDict
 
-echo "Case configured: $CASE"
+echo "Case configured: $PWD"
 
 checkMesh | tee log.checkMesh.configured
